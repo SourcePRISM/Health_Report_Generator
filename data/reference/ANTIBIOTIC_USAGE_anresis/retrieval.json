@@ -2,9 +2,9 @@
   "dataset_id": "ANTIBIOTIC_USAGE_anresis",
   "csv_source_url": "https://api.idd.bag.admin.ch/api/v1/export/latest/ANTIBIOTIC_USAGE_anresis/csv",
   "metadata_source_url": "https://api.idd.bag.admin.ch/api/v1/export/latest/ANTIBIOTIC_USAGE_anresis/metadata",
-  "retrieved_at_utc": "2026-11-05T03:38:19.127319+00:00",
+  "retrieved_at_utc": "2026-12-03T22:15:18.044269+00:00",
   "csv_sha256": "48b477208cafdc2bb3bd9937e2e10dc9c4984b5b5405b1056358e7e319045ca7",
-  "metadata_sha256": "b5881f0f928a46ce226af00986994786f9d7778f50a80676ad195d0f67350273",
+  "metadata_sha256": "5807b1fe3c97a57a11c5ec37d1b4206c54faf195bc3492f6b64975698f5b3a0d",
   "row_count": 352,
   "columns": [
     "valueCategory",

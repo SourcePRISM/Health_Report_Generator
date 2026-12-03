@@ -2,9 +2,9 @@
   "dataset_id": "COVID19_genomic_surveillance",
   "csv_source_url": "https://api.idd.bag.admin.ch/api/v1/export/latest/COVID19_genomic_surveillance/csv",
   "metadata_source_url": "https://api.idd.bag.admin.ch/api/v1/export/latest/COVID19_genomic_surveillance/metadata",
-  "retrieved_at_utc": "2026-11-26T05:18:49.875948+00:00",
+  "retrieved_at_utc": "2026-12-03T22:15:22.135217+00:00",
   "csv_sha256": "8440ae29f194fdd5cdd7adcdcd922aa76ffcad1e299d3a12424034da4aa3fb86",
-  "metadata_sha256": "4b4873247638468962a3831697b130828e16717cb9a59f673e61c1a2d1eda822",
+  "metadata_sha256": "a57be544cfbc127d6d37bc53077e2f31750bc5108d16021d74031ccd301b4970",
   "row_count": 198,
   "columns": [
     "valueCategory",

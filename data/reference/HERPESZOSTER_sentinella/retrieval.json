@@ -2,9 +2,9 @@
   "dataset_id": "HERPESZOSTER_sentinella",
   "csv_source_url": "https://api.idd.bag.admin.ch/api/v1/export/latest/HERPESZOSTER_sentinella/csv",
   "metadata_source_url": "https://api.idd.bag.admin.ch/api/v1/export/latest/HERPESZOSTER_sentinella/metadata",
-  "retrieved_at_utc": "2026-11-05T03:38:38.183825+00:00",
+  "retrieved_at_utc": "2026-12-03T22:15:48.363894+00:00",
   "csv_sha256": "fd3d19b04f6e7627a964c79b4b5c876c80088d02cc7af9dd1e329e0cec9c7cec",
-  "metadata_sha256": "3603f8115de297b6795e8e6682a0f5259bab3f810743f4e9641a7d2f6d1e9291",
+  "metadata_sha256": "5d361eaa9c3ace8e1e2c7825b578923dae59f556f2cb2b3a902d67364529100e",
   "row_count": 10,
   "columns": [
     "valueCategory",

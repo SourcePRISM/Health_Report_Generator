@@ -2,9 +2,9 @@
   "dataset_id": "DIPHTHERIA_oblig",
   "csv_source_url": "https://api.idd.bag.admin.ch/api/v1/export/latest/DIPHTHERIA_oblig/csv",
   "metadata_source_url": "https://api.idd.bag.admin.ch/api/v1/export/latest/DIPHTHERIA_oblig/metadata",
-  "retrieved_at_utc": "2026-11-05T03:38:34.628372+00:00",
+  "retrieved_at_utc": "2026-12-03T22:15:42.143383+00:00",
   "csv_sha256": "3bdbb4b461ea5884670d29c5d88e3ec57cc773c5ca315a36b71dae97e30c846f",
-  "metadata_sha256": "f479529d275cbd3999d4630886279640bf51a4b46d2513d07d7ed45f6321f04a",
+  "metadata_sha256": "d11464cbb4f598eada6aa185fcdcf5c48ef2a70ef62ea68b24826d717c3026d4",
   "row_count": 26,
   "columns": [
     "valueCategory",

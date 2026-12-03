@@ -2,9 +2,9 @@
   "dataset_id": "MONKEYPOX_oblig",
   "csv_source_url": "https://api.idd.bag.admin.ch/api/v1/export/latest/MONKEYPOX_oblig/csv",
   "metadata_source_url": "https://api.idd.bag.admin.ch/api/v1/export/latest/MONKEYPOX_oblig/metadata",
-  "retrieved_at_utc": "2026-11-05T03:38:44.807550+00:00",
+  "retrieved_at_utc": "2026-12-03T22:15:58.188760+00:00",
   "csv_sha256": "dff15d3f80cc55da9ee9a1b34af2fd5941a2ac55b6bfdf5b425c053925c06656",
-  "metadata_sha256": "b66d5a35f2aaed9163a2be6d77cd855528d674f01709cc5cc338f7fefeb7e182",
+  "metadata_sha256": "d0bfbd37afde1ffe2dab43bffb7c91a29e9a96b5e443d49c6ee4f5a70575a8f6",
   "row_count": 8,
   "columns": [
     "valueCategory",

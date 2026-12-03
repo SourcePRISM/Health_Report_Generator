@@ -164,6 +164,7 @@ cases,2026-M06,month,CHFL,CHFL,all,4,9168011,0.04,19,stagnant,NA,NA,NA,NA
 cases,2026-M07,month,CHFL,CHFL,all,10,9168011,0.11,29,rising,NA,NA,NA,NA
 cases,2026-M08,month,CHFL,CHFL,all,5,9168011,0.05,34,stagnant,NA,NA,NA,NA
 cases,2026-M09,month,CHFL,CHFL,all,5,9168011,0.05,39,stagnant,NA,NA,NA,NA
+cases,2026-M10,month,CHFL,CHFL,all,10,9168011,0.11,49,stagnant,NA,NA,NA,NA
 cases,2013,year,CHFL,CHFL,all,65,8176760,0.79,NA,NA,NA,NA,NA,NA
 cases,2014,year,CHFL,CHFL,all,100,8275032,1.21,NA,NA,35,0.42,53.2,NA
 cases,2015,year,CHFL,CHFL,all,51,8364748,0.61,NA,stagnant,-49,-0.6,-49.6,NA

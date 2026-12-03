@@ -2,9 +2,9 @@
   "dataset_id": "RUBELLA_oblig",
   "csv_source_url": "https://api.idd.bag.admin.ch/api/v1/export/latest/RUBELLA_oblig/csv",
   "metadata_source_url": "https://api.idd.bag.admin.ch/api/v1/export/latest/RUBELLA_oblig/metadata",
-  "retrieved_at_utc": "2026-11-05T03:38:51.866257+00:00",
+  "retrieved_at_utc": "2026-12-03T22:16:09.162534+00:00",
   "csv_sha256": "1ce09e594661ad0bdf593d5fe27dbc3527ab900a9b568b278e6475ba1c60eca9",
-  "metadata_sha256": "ba162ae36ac02078466e97394edb74767285fa0bf1e40b8f2e564d6568be7b67",
+  "metadata_sha256": "f7cd3365f561da8b84fbbd8dba790416afe97b5b0a641189dee13dd250295ebd",
   "row_count": 26,
   "columns": [
     "valueCategory",

@@ -2,9 +2,9 @@
   "dataset_id": "TRICHINELLOSIS_oblig",
   "csv_source_url": "https://api.idd.bag.admin.ch/api/v1/export/latest/TRICHINELLOSIS_oblig/csv",
   "metadata_source_url": "https://api.idd.bag.admin.ch/api/v1/export/latest/TRICHINELLOSIS_oblig/metadata",
-  "retrieved_at_utc": "2026-11-05T03:38:53.990508+00:00",
+  "retrieved_at_utc": "2026-12-03T22:16:12.155365+00:00",
   "csv_sha256": "c64b757b914e61f2537e8dbf716483ff46207a4e7d6cab52918a01f4840c73f5",
-  "metadata_sha256": "5ad4cffbe466433fad4dc5168716aa6bbda83099e2fe3165987c0e161aa22e3a",
+  "metadata_sha256": "88eedfe6bb64ba3823b13172840e59b590d87259d3be1952950145806dd83bad",
   "row_count": 26,
   "columns": [
     "valueCategory",

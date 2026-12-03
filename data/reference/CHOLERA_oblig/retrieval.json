@@ -2,9 +2,9 @@
   "dataset_id": "CHOLERA_oblig",
   "csv_source_url": "https://api.idd.bag.admin.ch/api/v1/export/latest/CHOLERA_oblig/csv",
   "metadata_source_url": "https://api.idd.bag.admin.ch/api/v1/export/latest/CHOLERA_oblig/metadata",
-  "retrieved_at_utc": "2026-11-05T03:38:21.517174+00:00",
+  "retrieved_at_utc": "2026-12-03T22:15:21.152311+00:00",
   "csv_sha256": "38e6096bbc3ed622cb12df9439d0305b4883da282f4002d9ff1d59b6c6f42677",
-  "metadata_sha256": "5b1b58de7d0c8cbe1ecc2285a8e6e9270fbe1df14162fd7cad12855bbed19920",
+  "metadata_sha256": "156f364b83db573c0bbb987e8c4609d6e427183edae1ca01e8aaebc8d7ab4ad9",
   "row_count": 26,
   "columns": [
     "valueCategory",

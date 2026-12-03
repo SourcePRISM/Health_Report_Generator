@@ -2,9 +2,9 @@
   "dataset_id": "HANTA_oblig",
   "csv_source_url": "https://api.idd.bag.admin.ch/api/v1/export/latest/HANTA_oblig/csv",
   "metadata_source_url": "https://api.idd.bag.admin.ch/api/v1/export/latest/HANTA_oblig/metadata",
-  "retrieved_at_utc": "2026-11-05T03:38:36.309938+00:00",
+  "retrieved_at_utc": "2026-12-03T22:15:44.582315+00:00",
   "csv_sha256": "2206ba6ed07c7965f7538066b6aa9e1a6daccb5cd2bd3f08a209a890023ca887",
-  "metadata_sha256": "3b8806ac635edbf13a9f89a83908d6bd293cda272bc603540caf99b9bd1419fb",
+  "metadata_sha256": "ba2eee2a4c25a509c4a3ae5ecb764f12db4f77edf4590f6de73fecc34e8035b3",
   "row_count": 26,
   "columns": [
     "valueCategory",

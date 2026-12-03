@@ -2,9 +2,9 @@
   "dataset_id": "AIDS_oblig",
   "csv_source_url": "https://api.idd.bag.admin.ch/api/v1/export/latest/AIDS_oblig/csv",
   "metadata_source_url": "https://api.idd.bag.admin.ch/api/v1/export/latest/AIDS_oblig/metadata",
-  "retrieved_at_utc": "2026-11-05T03:38:17.162217+00:00",
+  "retrieved_at_utc": "2026-12-03T22:15:16.114233+00:00",
   "csv_sha256": "54fe3ac5be04ed9156a2a09608b0453a8dd3bf724bc773b8a50a7fded969dfdb",
-  "metadata_sha256": "578c27f118fc327752040e5ab6132a16a92341a20c18db698203167a586cae67",
+  "metadata_sha256": "5eeaf775c0c36848deab17c9cea0b37b6ab96535e8098c857dee092881eb470c",
   "row_count": 13,
   "columns": [
     "valueCategory",

@@ -2,9 +2,9 @@
   "dataset_id": "MENINGO_oblig",
   "csv_source_url": "https://api.idd.bag.admin.ch/api/v1/export/latest/MENINGO_oblig/csv",
   "metadata_source_url": "https://api.idd.bag.admin.ch/api/v1/export/latest/MENINGO_oblig/metadata",
-  "retrieved_at_utc": "2026-11-05T03:38:44.486556+00:00",
+  "retrieved_at_utc": "2026-12-03T22:15:57.857533+00:00",
   "csv_sha256": "944e9622dd4ac661e95b3e5ea0b470227bcec29e6b7bb43c402646f28f545c72",
-  "metadata_sha256": "bf0c707470e414158cc6c1219729fc27b613fc52f8eabd2595f7515b0f2ef804",
+  "metadata_sha256": "a52de7868b162440e2a192342cdaa4bf3ad974402a61437660edf485bb1db012",
   "row_count": 26,
   "columns": [
     "valueCategory",

@@ -2,9 +2,9 @@
   "dataset_id": "BRUCELLOSIS_oblig",
   "csv_source_url": "https://api.idd.bag.admin.ch/api/v1/export/latest/BRUCELLOSIS_oblig/csv",
   "metadata_source_url": "https://api.idd.bag.admin.ch/api/v1/export/latest/BRUCELLOSIS_oblig/metadata",
-  "retrieved_at_utc": "2026-11-05T03:38:19.791085+00:00",
+  "retrieved_at_utc": "2026-12-03T22:15:18.706406+00:00",
   "csv_sha256": "9d07a968ae965275caa2403e3150db28d542d74c8a3d2b0125b74a17c781bdee",
-  "metadata_sha256": "0190fd19f38474672b6e7f2935a0406bfb587ace22a4cd226a53b9efa5f2fa2c",
+  "metadata_sha256": "55e3102fe10be5b0aadbdb6573317227cab4984a37c2515ad6df3bdd8c265351",
   "row_count": 26,
   "columns": [
     "valueCategory",

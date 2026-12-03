@@ -142,7 +142,7 @@ cases,2024-M08,month,CHFL,CHFL,all,agegroup_sti,all,32,9091915,0.35,254,NA,NA,NA
 cases,2024-M09,month,CHFL,CHFL,all,agegroup_sti,all,25,9091915,0.27,279,NA,NA,NA,NA,NA,NA,NA,TRUE
 cases,2024-M10,month,CHFL,CHFL,all,agegroup_sti,all,31,9091915,0.34,310,NA,NA,NA,NA,NA,NA,NA,TRUE
 cases,2024-M11,month,CHFL,CHFL,all,agegroup_sti,all,29,9091915,0.32,339,NA,NA,NA,NA,NA,NA,NA,TRUE
-cases,2024-M12,month,CHFL,CHFL,all,agegroup_sti,all,19,9091915,0.21,358,NA,NA,NA,NA,NA,NA,NA,TRUE
+cases,2024-M12,month,CHFL,CHFL,all,agegroup_sti,all,18,9091915,0.2,357,NA,NA,NA,NA,NA,NA,NA,TRUE
 cases,2025-M01,month,CHFL,CHFL,all,agegroup_sti,all,41,9168011,0.45,41,NA,NA,NA,NA,NA,NA,NA,TRUE
 cases,2025-M02,month,CHFL,CHFL,all,agegroup_sti,all,27,9168011,0.29,68,NA,NA,NA,NA,NA,NA,NA,TRUE
 cases,2025-M03,month,CHFL,CHFL,all,agegroup_sti,all,36,9168011,0.39,104,NA,NA,NA,NA,NA,NA,NA,TRUE
@@ -154,14 +154,15 @@ cases,2025-M08,month,CHFL,CHFL,all,agegroup_sti,all,31,9168011,0.34,273,NA,NA,NA
 cases,2025-M09,month,CHFL,CHFL,all,agegroup_sti,all,38,9168011,0.41,311,NA,NA,NA,NA,NA,NA,NA,TRUE
 cases,2025-M10,month,CHFL,CHFL,all,agegroup_sti,all,23,9168011,0.25,334,NA,NA,NA,NA,NA,NA,NA,TRUE
 cases,2025-M11,month,CHFL,CHFL,all,agegroup_sti,all,23,9168011,0.25,357,NA,NA,NA,NA,NA,NA,NA,TRUE
-cases,2025-M12,month,CHFL,CHFL,all,agegroup_sti,all,30,9168011,0.33,387,NA,NA,NA,NA,NA,NA,NA,TRUE
-cases,2026-M01,month,CHFL,CHFL,all,agegroup_sti,all,33,9168011,0.36,33,NA,NA,NA,NA,NA,NA,NA,TRUE
-cases,2026-M02,month,CHFL,CHFL,all,agegroup_sti,all,28,9168011,0.31,61,NA,NA,NA,NA,NA,NA,NA,TRUE
-cases,2026-M03,month,CHFL,CHFL,all,agegroup_sti,all,32,9168011,0.35,93,NA,NA,NA,NA,NA,NA,NA,TRUE
-cases,2026-M04,month,CHFL,CHFL,all,agegroup_sti,all,25,9168011,0.27,118,NA,NA,NA,NA,NA,NA,NA,TRUE
-cases,2026-M05,month,CHFL,CHFL,all,agegroup_sti,all,29,9168011,0.32,147,NA,NA,NA,NA,NA,NA,NA,TRUE
-cases,2026-M06,month,CHFL,CHFL,all,agegroup_sti,all,33,9168011,0.36,180,NA,NA,NA,NA,NA,NA,NA,TRUE
-cases,2026-M07,month,CHFL,CHFL,all,agegroup_sti,all,40,9168011,0.44,220,NA,NA,NA,NA,NA,NA,NA,TRUE
+cases,2025-M12,month,CHFL,CHFL,all,agegroup_sti,all,29,9168011,0.32,386,NA,NA,NA,NA,NA,NA,NA,TRUE
+cases,2026-M01,month,CHFL,CHFL,all,agegroup_sti,all,32,9168011,0.35,32,NA,NA,NA,NA,NA,NA,NA,TRUE
+cases,2026-M02,month,CHFL,CHFL,all,agegroup_sti,all,28,9168011,0.31,60,NA,NA,NA,NA,NA,NA,NA,TRUE
+cases,2026-M03,month,CHFL,CHFL,all,agegroup_sti,all,30,9168011,0.33,90,NA,NA,NA,NA,NA,NA,NA,TRUE
+cases,2026-M04,month,CHFL,CHFL,all,agegroup_sti,all,25,9168011,0.27,115,NA,NA,NA,NA,NA,NA,NA,TRUE
+cases,2026-M05,month,CHFL,CHFL,all,agegroup_sti,all,29,9168011,0.32,144,NA,NA,NA,NA,NA,NA,NA,TRUE
+cases,2026-M06,month,CHFL,CHFL,all,agegroup_sti,all,33,9168011,0.36,177,NA,NA,NA,NA,NA,NA,NA,TRUE
+cases,2026-M07,month,CHFL,CHFL,all,agegroup_sti,all,41,9168011,0.45,218,NA,NA,NA,NA,NA,NA,NA,TRUE
+cases,2026-M08,month,CHFL,CHFL,all,agegroup_sti,all,24,9168011,0.26,242,NA,NA,NA,NA,NA,NA,NA,TRUE
 min_value_5y,2017-M01,month,CHFL,CHFL,all,agegroup_sti,all,40,NA,0.48,40,NA,NA,NA,NA,NA,NA,NA,TRUE
 min_value_5y,2017-M02,month,CHFL,CHFL,all,agegroup_sti,all,39,NA,0.46,87,NA,NA,NA,NA,NA,NA,NA,TRUE
 min_value_5y,2017-M03,month,CHFL,CHFL,all,agegroup_sti,all,41,NA,0.48,130,NA,NA,NA,NA,NA,NA,NA,TRUE
@@ -257,7 +258,7 @@ min_value_5y,2024-M08,month,CHFL,CHFL,all,agegroup_sti,all,18,NA,0.21,190,NA,NA,
 min_value_5y,2024-M09,month,CHFL,CHFL,all,agegroup_sti,all,17,NA,0.2,207,NA,NA,NA,NA,NA,NA,NA,TRUE
 min_value_5y,2024-M10,month,CHFL,CHFL,all,agegroup_sti,all,22,NA,0.25,231,NA,NA,NA,NA,NA,NA,NA,TRUE
 min_value_5y,2024-M11,month,CHFL,CHFL,all,agegroup_sti,all,28,NA,0.32,259,NA,NA,NA,NA,NA,NA,NA,TRUE
-min_value_5y,2024-M12,month,CHFL,CHFL,all,agegroup_sti,all,19,NA,0.21,287,NA,NA,NA,NA,NA,NA,NA,TRUE
+min_value_5y,2024-M12,month,CHFL,CHFL,all,agegroup_sti,all,18,NA,0.2,287,NA,NA,NA,NA,NA,NA,NA,TRUE
 min_value_5y,2025-M01,month,CHFL,CHFL,all,agegroup_sti,all,24,NA,0.27,24,NA,NA,NA,NA,NA,NA,NA,TRUE
 min_value_5y,2025-M02,month,CHFL,CHFL,all,agegroup_sti,all,21,NA,0.23,47,NA,NA,NA,NA,NA,NA,NA,TRUE
 min_value_5y,2025-M03,month,CHFL,CHFL,all,agegroup_sti,all,28,NA,0.32,78,NA,NA,NA,NA,NA,NA,NA,TRUE
@@ -269,14 +270,15 @@ min_value_5y,2025-M08,month,CHFL,CHFL,all,agegroup_sti,all,22,NA,0.25,197,NA,NA,
 min_value_5y,2025-M09,month,CHFL,CHFL,all,agegroup_sti,all,24,NA,0.27,221,NA,NA,NA,NA,NA,NA,NA,TRUE
 min_value_5y,2025-M10,month,CHFL,CHFL,all,agegroup_sti,all,22,NA,0.25,243,NA,NA,NA,NA,NA,NA,NA,TRUE
 min_value_5y,2025-M11,month,CHFL,CHFL,all,agegroup_sti,all,23,NA,0.25,283,NA,NA,NA,NA,NA,NA,NA,TRUE
-min_value_5y,2025-M12,month,CHFL,CHFL,all,agegroup_sti,all,19,NA,0.21,304,NA,NA,NA,NA,NA,NA,NA,TRUE
+min_value_5y,2025-M12,month,CHFL,CHFL,all,agegroup_sti,all,18,NA,0.2,304,NA,NA,NA,NA,NA,NA,NA,TRUE
 min_value_5y,2026-M01,month,CHFL,CHFL,all,agegroup_sti,all,26,NA,0.29,26,NA,NA,NA,NA,NA,NA,NA,TRUE
 min_value_5y,2026-M02,month,CHFL,CHFL,all,agegroup_sti,all,21,NA,0.23,47,NA,NA,NA,NA,NA,NA,NA,TRUE
-min_value_5y,2026-M03,month,CHFL,CHFL,all,agegroup_sti,all,31,NA,0.34,82,NA,NA,NA,NA,NA,NA,NA,TRUE
+min_value_5y,2026-M03,month,CHFL,CHFL,all,agegroup_sti,all,30,NA,0.33,82,NA,NA,NA,NA,NA,NA,NA,TRUE
 min_value_5y,2026-M04,month,CHFL,CHFL,all,agegroup_sti,all,25,NA,0.27,107,NA,NA,NA,NA,NA,NA,NA,TRUE
 min_value_5y,2026-M05,month,CHFL,CHFL,all,agegroup_sti,all,28,NA,0.32,143,NA,NA,NA,NA,NA,NA,NA,TRUE
 min_value_5y,2026-M06,month,CHFL,CHFL,all,agegroup_sti,all,31,NA,0.35,174,NA,NA,NA,NA,NA,NA,NA,TRUE
 min_value_5y,2026-M07,month,CHFL,CHFL,all,agegroup_sti,all,27,NA,0.3,206,NA,NA,NA,NA,NA,NA,NA,TRUE
+min_value_5y,2026-M08,month,CHFL,CHFL,all,agegroup_sti,all,24,NA,0.26,237,NA,NA,NA,NA,NA,NA,NA,TRUE
 median_value_5y,2017-M01,month,CHFL,CHFL,all,agegroup_sti,all,45,NA,0.54,45,NA,NA,NA,NA,NA,NA,NA,TRUE
 median_value_5y,2017-M02,month,CHFL,CHFL,all,agegroup_sti,all,44,NA,0.53,89,NA,NA,NA,NA,NA,NA,NA,TRUE
 median_value_5y,2017-M03,month,CHFL,CHFL,all,agegroup_sti,all,53,NA,0.64,142,NA,NA,NA,NA,NA,NA,NA,TRUE
@@ -384,14 +386,15 @@ median_value_5y,2025-M08,month,CHFL,CHFL,all,agegroup_sti,all,31,NA,0.35,239,NA,
 median_value_5y,2025-M09,month,CHFL,CHFL,all,agegroup_sti,all,27,NA,0.3,279,NA,NA,NA,NA,NA,NA,NA,TRUE
 median_value_5y,2025-M10,month,CHFL,CHFL,all,agegroup_sti,all,29,NA,0.33,310,NA,NA,NA,NA,NA,NA,NA,TRUE
 median_value_5y,2025-M11,month,CHFL,CHFL,all,agegroup_sti,all,30,NA,0.34,339,NA,NA,NA,NA,NA,NA,NA,TRUE
-median_value_5y,2025-M12,month,CHFL,CHFL,all,agegroup_sti,all,26,NA,0.29,358,NA,NA,NA,NA,NA,NA,NA,TRUE
+median_value_5y,2025-M12,month,CHFL,CHFL,all,agegroup_sti,all,26,NA,0.29,357,NA,NA,NA,NA,NA,NA,NA,TRUE
 median_value_5y,2026-M01,month,CHFL,CHFL,all,agegroup_sti,all,30,NA,0.33,30,NA,NA,NA,NA,NA,NA,NA,TRUE
-median_value_5y,2026-M02,month,CHFL,CHFL,all,agegroup_sti,all,28,NA,0.31,61,NA,NA,NA,NA,NA,NA,NA,TRUE
-median_value_5y,2026-M03,month,CHFL,CHFL,all,agegroup_sti,all,32,NA,0.36,93,NA,NA,NA,NA,NA,NA,NA,TRUE
-median_value_5y,2026-M04,month,CHFL,CHFL,all,agegroup_sti,all,27,NA,0.3,118,NA,NA,NA,NA,NA,NA,NA,TRUE
-median_value_5y,2026-M05,month,CHFL,CHFL,all,agegroup_sti,all,30,NA,0.33,147,NA,NA,NA,NA,NA,NA,NA,TRUE
+median_value_5y,2026-M02,month,CHFL,CHFL,all,agegroup_sti,all,28,NA,0.31,60,NA,NA,NA,NA,NA,NA,NA,TRUE
+median_value_5y,2026-M03,month,CHFL,CHFL,all,agegroup_sti,all,32,NA,0.36,90,NA,NA,NA,NA,NA,NA,NA,TRUE
+median_value_5y,2026-M04,month,CHFL,CHFL,all,agegroup_sti,all,27,NA,0.3,115,NA,NA,NA,NA,NA,NA,NA,TRUE
+median_value_5y,2026-M05,month,CHFL,CHFL,all,agegroup_sti,all,30,NA,0.33,144,NA,NA,NA,NA,NA,NA,NA,TRUE
 median_value_5y,2026-M06,month,CHFL,CHFL,all,agegroup_sti,all,33,NA,0.36,180,NA,NA,NA,NA,NA,NA,NA,TRUE
-median_value_5y,2026-M07,month,CHFL,CHFL,all,agegroup_sti,all,32,NA,0.36,220,NA,NA,NA,NA,NA,NA,NA,TRUE
+median_value_5y,2026-M07,month,CHFL,CHFL,all,agegroup_sti,all,32,NA,0.36,218,NA,NA,NA,NA,NA,NA,NA,TRUE
+median_value_5y,2026-M08,month,CHFL,CHFL,all,agegroup_sti,all,31,NA,0.35,242,NA,NA,NA,NA,NA,NA,NA,TRUE
 max_value_5y,2017-M01,month,CHFL,CHFL,all,agegroup_sti,all,50,NA,0.6,50,NA,NA,NA,NA,NA,NA,NA,TRUE
 max_value_5y,2017-M02,month,CHFL,CHFL,all,agegroup_sti,all,47,NA,0.57,91,NA,NA,NA,NA,NA,NA,NA,TRUE
 max_value_5y,2017-M03,month,CHFL,CHFL,all,agegroup_sti,all,56,NA,0.67,144,NA,NA,NA,NA,NA,NA,NA,TRUE
@@ -506,7 +509,8 @@ max_value_5y,2026-M03,month,CHFL,CHFL,all,agegroup_sti,all,36,NA,0.39,104,NA,NA,
 max_value_5y,2026-M04,month,CHFL,CHFL,all,agegroup_sti,all,35,NA,0.38,135,NA,NA,NA,NA,NA,NA,NA,TRUE
 max_value_5y,2026-M05,month,CHFL,CHFL,all,agegroup_sti,all,36,NA,0.4,167,NA,NA,NA,NA,NA,NA,NA,TRUE
 max_value_5y,2026-M06,month,CHFL,CHFL,all,agegroup_sti,all,37,NA,0.41,204,NA,NA,NA,NA,NA,NA,NA,TRUE
-max_value_5y,2026-M07,month,CHFL,CHFL,all,agegroup_sti,all,40,NA,0.44,242,NA,NA,NA,NA,NA,NA,NA,TRUE
+max_value_5y,2026-M07,month,CHFL,CHFL,all,agegroup_sti,all,41,NA,0.45,242,NA,NA,NA,NA,NA,NA,NA,TRUE
+max_value_5y,2026-M08,month,CHFL,CHFL,all,agegroup_sti,all,32,NA,0.36,273,NA,NA,NA,NA,NA,NA,NA,TRUE
 cases,2013,year,CH,country,all,agegroup_sti,all,573,8139631,7.04,NA,NA,NA,100,NA,NA,NA,NA,TRUE
 cases,2013,year,CHFL,CHFL,all,agegroup_sti,all,573,8176760,7.01,NA,NA,NA,100,NA,NA,NA,NA,TRUE
 cases,2013,year,FL,country,all,agegroup_sti,all,0,37129,0,NA,NA,NA,0,NA,NA,NA,NA,TRUE
@@ -621,26 +625,26 @@ cases,2023,year,région_lémanique,grossregion,all,agegroup_sti,all,108,1736124,
 cases,2023,year,ticino,grossregion,all,agegroup_sti,all,12,357720,3.35,NA,10,NA,3.1,NA,NA,NA,NA,TRUE
 cases,2023,year,zentralschweiz,grossregion,all,agegroup_sti,all,24,854922,2.81,NA,19,NA,6.2,NA,NA,NA,NA,TRUE
 cases,2023,year,zürich,grossregion,all,agegroup_sti,all,83,1605508,5.17,NA,85,NA,21.4,NA,NA,NA,NA,TRUE
-cases,2024,year,CH,country,all,agegroup_sti,all,358,9051029,3.96,NA,364.7,NA,100,NA,NA,NA,NA,TRUE
-cases,2024,year,CHFL,CHFL,all,agegroup_sti,all,358,9091915,3.94,NA,365.3,stagnant,100,-31,-0.38,-8.8,337.4,TRUE
+cases,2024,year,CH,country,all,agegroup_sti,all,357,9051029,3.94,NA,364.3,NA,100,NA,NA,NA,NA,TRUE
+cases,2024,year,CHFL,CHFL,all,agegroup_sti,all,357,9091915,3.93,NA,365,stagnant,100,-32,-0.39,-9,337.2,TRUE
 cases,2024,year,FL,country,all,agegroup_sti,all,0,40886,0,NA,0.7,NA,0,NA,NA,NA,NA,TRUE
 cases,2024,year,espace_mittelland,grossregion,all,agegroup_sti,all,58,1962040,2.96,NA,63.3,NA,16.2,NA,NA,NA,NA,TRUE
 cases,2024,year,nordwestschweiz,grossregion,all,agegroup_sti,all,48,1238515,3.88,NA,40.3,NA,13.4,NA,NA,NA,NA,TRUE
 cases,2024,year,ostschweiz,grossregion,all,agegroup_sti,all,24,1250159,1.92,NA,33.7,NA,6.7,NA,NA,NA,NA,TRUE
-cases,2024,year,région_lémanique,grossregion,all,agegroup_sti,all,126,1757496,7.17,NA,115,NA,35.2,NA,NA,NA,NA,TRUE
+cases,2024,year,région_lémanique,grossregion,all,agegroup_sti,all,125,1757496,7.11,NA,114.7,NA,35,NA,NA,NA,NA,TRUE
 cases,2024,year,ticino,grossregion,all,agegroup_sti,all,6,358903,1.67,NA,9.7,NA,1.7,NA,NA,NA,NA,TRUE
-cases,2024,year,zentralschweiz,grossregion,all,agegroup_sti,all,17,863896,1.97,NA,20.7,NA,4.7,NA,NA,NA,NA,TRUE
+cases,2024,year,zentralschweiz,grossregion,all,agegroup_sti,all,17,863896,1.97,NA,20.7,NA,4.8,NA,NA,NA,NA,TRUE
 cases,2024,year,zürich,grossregion,all,agegroup_sti,all,79,1620020,4.88,NA,81.7,NA,22.1,NA,NA,NA,NA,TRUE
-cases,2025,year,CH,country,all,agegroup_sti,all,386,9127125,4.23,NA,377.3,NA,99.7,NA,NA,NA,NA,TRUE
-cases,2025,year,CHFL,CHFL,all,agegroup_sti,all,387,9168011,4.22,NA,378,stagnant,100,29,0.28,7.1,357.4,TRUE
+cases,2025,year,CH,country,all,agegroup_sti,all,385,9127125,4.22,NA,376.7,NA,99.7,NA,NA,NA,NA,TRUE
+cases,2025,year,CHFL,CHFL,all,agegroup_sti,all,386,9168011,4.21,NA,377.3,stagnant,100,29,0.28,7.1,357,TRUE
 cases,2025,year,FL,country,all,agegroup_sti,all,1,40886,2.45,NA,0.7,NA,0.3,NA,NA,NA,NA,TRUE
-cases,2025,year,espace_mittelland,grossregion,all,agegroup_sti,all,55,1974171,2.79,NA,65.3,NA,14.2,NA,NA,NA,NA,TRUE
+cases,2025,year,espace_mittelland,grossregion,all,agegroup_sti,all,54,1974171,2.74,NA,65,NA,14,NA,NA,NA,NA,TRUE
 cases,2025,year,nordwestschweiz,grossregion,all,agegroup_sti,all,46,1251797,3.67,NA,43,NA,11.9,NA,NA,NA,NA,TRUE
-cases,2025,year,ostschweiz,grossregion,all,agegroup_sti,all,36,1260895,2.86,NA,34.3,NA,9.3,NA,NA,NA,NA,TRUE
-cases,2025,year,région_lémanique,grossregion,all,agegroup_sti,all,109,1776847,6.13,NA,114.3,NA,28.2,NA,NA,NA,NA,TRUE
+cases,2025,year,ostschweiz,grossregion,all,agegroup_sti,all,36,1260895,2.86,NA,34.3,NA,9.4,NA,NA,NA,NA,TRUE
+cases,2025,year,région_lémanique,grossregion,all,agegroup_sti,all,109,1776847,6.13,NA,114,NA,28.3,NA,NA,NA,NA,TRUE
 cases,2025,year,ticino,grossregion,all,agegroup_sti,all,14,359783,3.89,NA,10.7,NA,3.6,NA,NA,NA,NA,TRUE
 cases,2025,year,zentralschweiz,grossregion,all,agegroup_sti,all,39,870714,4.48,NA,26.7,NA,10.1,NA,NA,NA,NA,TRUE
-cases,2025,year,zürich,grossregion,all,agegroup_sti,all,87,1632918,5.33,NA,83,NA,22.5,NA,NA,NA,NA,TRUE
+cases,2025,year,zürich,grossregion,all,agegroup_sti,all,87,1632918,5.33,NA,83,NA,22.6,NA,NA,NA,NA,TRUE
 cases,2013,year,CHFL,CHFL,0 - 14,agegroup_sti,all,4,1217925,0.33,NA,NA,NA,NA,NA,NA,NA,NA,TRUE
 cases,2013,year,CHFL,CHFL,15 - 24,agegroup_sti,all,56,944607,5.93,NA,NA,NA,NA,NA,NA,NA,NA,TRUE
 cases,2013,year,CHFL,CHFL,25 - 34,agegroup_sti,all,186,1118572,16.63,NA,NA,NA,NA,NA,NA,NA,NA,TRUE
@@ -731,7 +735,7 @@ cases,2023,year,CHFL,CHFL,65+,agegroup_sti,all,15,1738391,0.86,NA,NA,NA,NA,NA,NA
 cases,2023,year,CHFL,CHFL,unknown,agegroup_sti,all,1,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,TRUE
 cases,2024,year,CHFL,CHFL,0 - 14,agegroup_sti,all,1,1348976,0.07,NA,NA,NA,NA,NA,NA,NA,NA,TRUE
 cases,2024,year,CHFL,CHFL,15 - 24,agegroup_sti,all,25,932570,2.68,NA,NA,NA,NA,NA,NA,NA,NA,TRUE
-cases,2024,year,CHFL,CHFL,25 - 34,agegroup_sti,all,90,1211964,7.43,NA,NA,NA,NA,NA,NA,NA,NA,TRUE
+cases,2024,year,CHFL,CHFL,25 - 34,agegroup_sti,all,89,1211964,7.34,NA,NA,NA,NA,NA,NA,NA,NA,TRUE
 cases,2024,year,CHFL,CHFL,35 - 44,agegroup_sti,all,120,1320867,9.08,NA,NA,NA,NA,NA,NA,NA,NA,TRUE
 cases,2024,year,CHFL,CHFL,45 - 54,agegroup_sti,all,64,1235592,5.18,NA,NA,NA,NA,NA,NA,NA,NA,TRUE
 cases,2024,year,CHFL,CHFL,55 - 64,agegroup_sti,all,38,1264238,3.01,NA,NA,NA,NA,NA,NA,NA,NA,TRUE
@@ -742,7 +746,7 @@ cases,2025,year,CHFL,CHFL,15 - 24,agegroup_sti,all,29,941182,3.08,NA,NA,NA,NA,NA
 cases,2025,year,CHFL,CHFL,25 - 34,agegroup_sti,all,92,1211261,7.6,NA,NA,NA,NA,NA,NA,NA,NA,TRUE
 cases,2025,year,CHFL,CHFL,35 - 44,agegroup_sti,all,125,1337929,9.34,NA,NA,NA,NA,NA,NA,NA,NA,TRUE
 cases,2025,year,CHFL,CHFL,45 - 54,agegroup_sti,all,77,1241485,6.2,NA,NA,NA,NA,NA,NA,NA,NA,TRUE
-cases,2025,year,CHFL,CHFL,55 - 64,agegroup_sti,all,47,1271193,3.7,NA,NA,NA,NA,NA,NA,NA,NA,TRUE
+cases,2025,year,CHFL,CHFL,55 - 64,agegroup_sti,all,46,1271193,3.62,NA,NA,NA,NA,NA,NA,NA,NA,TRUE
 cases,2025,year,CHFL,CHFL,65+,agegroup_sti,all,15,1819103,0.82,NA,NA,NA,NA,NA,NA,NA,NA,TRUE
 cases,2025,year,CHFL,CHFL,unknown,agegroup_sti,all,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,TRUE
 cases,2013,year,CHFL,CHFL,all,agegroup_sti,female,152,4136269,3.67,NA,NA,NA,26.5,NA,NA,NA,NA,TRUE
@@ -778,9 +782,9 @@ cases,2022,year,CHFL,CHFL,all,agegroup_sti,unknown,1,NA,NA,NA,NA,NA,0.3,NA,NA,NA
 cases,2023,year,CHFL,CHFL,all,agegroup_sti,female,111,4530882,2.45,NA,NA,NA,28.5,NA,NA,NA,NA,TRUE
 cases,2023,year,CHFL,CHFL,all,agegroup_sti,male,271,4471391,6.06,NA,NA,NA,69.7,NA,NA,NA,NA,TRUE
 cases,2023,year,CHFL,CHFL,all,agegroup_sti,unknown,7,NA,NA,NA,NA,NA,1.8,NA,NA,NA,NA,TRUE
-cases,2024,year,CHFL,CHFL,all,agegroup_sti,female,96,4571296,2.1,NA,NA,NA,26.8,NA,NA,NA,NA,TRUE
-cases,2024,year,CHFL,CHFL,all,agegroup_sti,male,260,4520619,5.75,NA,NA,NA,72.6,NA,NA,NA,NA,TRUE
+cases,2024,year,CHFL,CHFL,all,agegroup_sti,female,96,4571296,2.1,NA,NA,NA,26.9,NA,NA,NA,NA,TRUE
+cases,2024,year,CHFL,CHFL,all,agegroup_sti,male,259,4520619,5.73,NA,NA,NA,72.5,NA,NA,NA,NA,TRUE
 cases,2024,year,CHFL,CHFL,all,agegroup_sti,unknown,2,NA,NA,NA,NA,NA,0.6,NA,NA,NA,NA,TRUE
-cases,2025,year,CHFL,CHFL,all,agegroup_sti,female,88,4607458,1.91,NA,NA,NA,22.7,NA,NA,NA,NA,TRUE
-cases,2025,year,CHFL,CHFL,all,agegroup_sti,male,298,4560553,6.53,NA,NA,NA,77,NA,NA,NA,NA,TRUE
+cases,2025,year,CHFL,CHFL,all,agegroup_sti,female,88,4607458,1.91,NA,NA,NA,22.8,NA,NA,NA,NA,TRUE
+cases,2025,year,CHFL,CHFL,all,agegroup_sti,male,297,4560553,6.51,NA,NA,NA,76.9,NA,NA,NA,NA,TRUE
 cases,2025,year,CHFL,CHFL,all,agegroup_sti,unknown,1,NA,NA,NA,NA,NA,0.3,NA,NA,NA,NA,TRUE

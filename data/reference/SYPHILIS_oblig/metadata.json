@@ -2,8 +2,8 @@
   "metaVariables": {
     "topic": "syphilis",
     "source": "mandatory_reporting_system",
-    "publishingDate": "2026-11-04",
-    "sourceDate": "2026-11-03",
+    "publishingDate": "2026-12-02",
+    "sourceDate": "2026-12-01",
     "publicationFrequency": {
       "frequency": "monthly",
       "frequencyDescription": "First Wednesday after day 1 of every month. The exact weekday can vary due to public holidays. Because of reporting delays, there is a gap of 3 months between the publication date and published data."
@@ -113,7 +113,7 @@
       "description": "Represents the value defined by the property 'valueCategory' within the given temporal unit and grouping.",
       "valueSetOrRange": [
         0,
-        1167
+        1175
       ],
       "nullValue": "NA",
       "type": "double"
@@ -122,7 +122,7 @@
       "description": "Cumulative sum of the property 'value' within a year.",
       "valueSetOrRange": [
         70,
-        1167
+        1175
       ],
       "nullValue": "NA",
       "type": "double"
@@ -131,7 +131,7 @@
       "description": "Right-aligned, rolling 3-year average of the property 'value' within the grouping described in the property name.",
       "valueSetOrRange": [
         2,
-        1142.7
+        1146.3
       ],
       "nullValue": "NA",
       "type": "double"
@@ -202,8 +202,8 @@
     "valueMean5y": {
       "description": "Right-aligned, rolling 5-year average of the property 'value'.",
       "valueSetOrRange": [
-        1022.2,
-        1099.6
+        1022.4,
+        1101.8
       ],
       "nullValue": "NA",
       "type": "double"

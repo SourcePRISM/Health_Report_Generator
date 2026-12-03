@@ -2,9 +2,9 @@
   "dataset_id": "CJD_oblig",
   "csv_source_url": "https://api.idd.bag.admin.ch/api/v1/export/latest/CJD_oblig/csv",
   "metadata_source_url": "https://api.idd.bag.admin.ch/api/v1/export/latest/CJD_oblig/metadata",
-  "retrieved_at_utc": "2026-11-05T03:38:22.025696+00:00",
+  "retrieved_at_utc": "2026-12-03T22:15:21.636298+00:00",
   "csv_sha256": "8ffcf73bd15a373cdb4e9ec0ebcfb39c5995b1756ae31d06d5e3db7ba0918b22",
-  "metadata_sha256": "7a02d4d649ef06ce5b4da6a75d3930095f8824151caf81a0966f8b6270bd4ad8",
+  "metadata_sha256": "02cc35cf3db1f18153c1cf8ac323980b92950e3cb449d99fb488501740bf9043",
   "row_count": 26,
   "columns": [
     "valueCategory",
