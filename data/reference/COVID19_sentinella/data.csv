@@ -2421,48 +2421,55 @@ consultations,2026-W42,week,region_3,sentinella_region,all,agegroup_ili_ari,all,
 consultations,2026-W42,week,region_4,sentinella_region,all,agegroup_ili_ari,all,133.3,39185.8,1712,15.31,0.35,falling,1.3,NA,NA,NA,NA,TRUE
 consultations,2026-W42,week,region_5,sentinella_region,all,agegroup_ili_ari,all,2690.4,41937,1935,100.15,2.17,rising,27,NA,NA,NA,NA,TRUE
 consultations,2026-W42,week,region_6,sentinella_region,all,agegroup_ili_ari,all,831.1,15695.8,1056,146.54,2.18,rising,8.3,NA,NA,NA,NA,TRUE
-consultations,2026-W43,week,CH,country,all,agegroup_ili_ari,all,9277.7,227257.7,12959,101.65,1.78,rising,100,NA,NA,NA,NA,TRUE
-consultations,2026-W43,week,region_1,sentinella_region,all,agegroup_ili_ari,all,2661,22801.2,1417,135.96,2.19,rising,26.6,NA,NA,NA,NA,TRUE
-consultations,2026-W43,week,region_2,sentinella_region,all,agegroup_ili_ari,all,1602.6,45931.7,2646,106.68,1.85,rising,16,NA,NA,NA,NA,TRUE
-consultations,2026-W43,week,region_3,sentinella_region,all,agegroup_ili_ari,all,1972,45395.7,2580,127.77,2.25,stagnant,19.7,NA,NA,NA,NA,TRUE
+consultations,2026-W43,week,CH,country,all,agegroup_ili_ari,all,9358,227257.7,12959,102.53,1.8,rising,100,NA,NA,NA,NA,TRUE
+consultations,2026-W43,week,region_1,sentinella_region,all,agegroup_ili_ari,all,2661,22801.2,1417,135.96,2.19,rising,26.4,NA,NA,NA,NA,TRUE
+consultations,2026-W43,week,region_2,sentinella_region,all,agegroup_ili_ari,all,1667.9,45931.7,2646,111.03,1.93,rising,16.6,NA,NA,NA,NA,TRUE
+consultations,2026-W43,week,region_3,sentinella_region,all,agegroup_ili_ari,all,1972,45395.7,2580,127.77,2.25,stagnant,19.6,NA,NA,NA,NA,TRUE
 consultations,2026-W43,week,region_4,sentinella_region,all,agegroup_ili_ari,all,272.2,38385,1944,31.26,0.62,stagnant,2.7,NA,NA,NA,NA,TRUE
-consultations,2026-W43,week,region_5,sentinella_region,all,agegroup_ili_ari,all,2556.9,60937.1,3290,95.18,1.76,rising,25.5,NA,NA,NA,NA,TRUE
+consultations,2026-W43,week,region_5,sentinella_region,all,agegroup_ili_ari,all,2556.9,60937.1,3290,95.18,1.76,rising,25.4,NA,NA,NA,NA,TRUE
 consultations,2026-W43,week,region_6,sentinella_region,all,agegroup_ili_ari,all,944.8,13807,1082,166.58,2.13,rising,9.4,NA,NA,NA,NA,TRUE
-consultations,2026-W44,week,CH,country,all,agegroup_ili_ari,all,9444.7,227091.6,13951,103.48,1.68,rising,100,NA,NA,NA,NA,TRUE
-consultations,2026-W44,week,region_1,sentinella_region,all,agegroup_ili_ari,all,2919.8,38879.9,2599,149.18,2.23,rising,28.7,NA,NA,NA,NA,TRUE
+consultations,2026-W44,week,CH,country,all,agegroup_ili_ari,all,9425.6,227551.8,13979,103.27,1.68,rising,100,NA,NA,NA,NA,TRUE
+consultations,2026-W44,week,region_1,sentinella_region,all,agegroup_ili_ari,all,2919.8,38879.9,2599,149.18,2.23,rising,28.8,NA,NA,NA,NA,TRUE
 consultations,2026-W44,week,region_2,sentinella_region,all,agegroup_ili_ari,all,937.5,44866.2,2745,62.41,1.02,falling,9.2,NA,NA,NA,NA,TRUE
-consultations,2026-W44,week,region_3,sentinella_region,all,agegroup_ili_ari,all,2071.2,40984.2,2479,134.2,2.22,falling,20.4,NA,NA,NA,NA,TRUE
+consultations,2026-W44,week,region_3,sentinella_region,all,agegroup_ili_ari,all,2048.8,41432.5,2506,132.75,2.19,falling,20.2,NA,NA,NA,NA,TRUE
 consultations,2026-W44,week,region_4,sentinella_region,all,agegroup_ili_ari,all,250.3,34778.6,1890,28.75,0.53,rising,2.5,NA,NA,NA,NA,TRUE
-consultations,2026-W44,week,region_5,sentinella_region,all,agegroup_ili_ari,all,2912.1,54427.8,3142,108.4,1.88,rising,28.6,NA,NA,NA,NA,TRUE
-consultations,2026-W44,week,region_6,sentinella_region,all,agegroup_ili_ari,all,1077.9,13154.9,1096,190.04,2.28,rising,10.6,NA,NA,NA,NA,TRUE
-consultations,2026-W45,week,CH,country,all,agegroup_ili_ari,all,12514.2,217340,12948,137.11,2.3,rising,100,NA,NA,NA,NA,TRUE
-consultations,2026-W45,week,region_1,sentinella_region,all,agegroup_ili_ari,all,3631.8,36107.9,2364,185.56,2.83,rising,27,NA,NA,NA,NA,TRUE
-consultations,2026-W45,week,region_2,sentinella_region,all,agegroup_ili_ari,all,1579,42811.9,2570,105.11,1.75,rising,11.7,NA,NA,NA,NA,TRUE
-consultations,2026-W45,week,region_3,sentinella_region,all,agegroup_ili_ari,all,3111.1,39191.3,2318,201.58,3.41,rising,23.1,NA,NA,NA,NA,TRUE
+consultations,2026-W44,week,region_5,sentinella_region,all,agegroup_ili_ari,all,2912.1,54427.8,3142,108.4,1.88,rising,28.7,NA,NA,NA,NA,TRUE
+consultations,2026-W44,week,region_6,sentinella_region,all,agegroup_ili_ari,all,1076.9,13166.8,1097,189.87,2.28,rising,10.6,NA,NA,NA,NA,TRUE
+consultations,2026-W45,week,CH,country,all,agegroup_ili_ari,all,12489.6,218509.6,13021,136.84,2.3,rising,100,NA,NA,NA,NA,TRUE
+consultations,2026-W45,week,region_1,sentinella_region,all,agegroup_ili_ari,all,3538.2,37061.8,2425,180.78,2.76,rising,26.4,NA,NA,NA,NA,TRUE
+consultations,2026-W45,week,region_2,sentinella_region,all,agegroup_ili_ari,all,1579,42811.9,2570,105.11,1.75,rising,11.8,NA,NA,NA,NA,TRUE
+consultations,2026-W45,week,region_3,sentinella_region,all,agegroup_ili_ari,all,3111.1,39191.3,2318,201.58,3.41,rising,23.2,NA,NA,NA,NA,TRUE
 consultations,2026-W45,week,region_4,sentinella_region,all,agegroup_ili_ari,all,413.1,35834.4,1901,47.44,0.89,rising,3.1,NA,NA,NA,NA,TRUE
-consultations,2026-W45,week,region_5,sentinella_region,all,agegroup_ili_ari,all,3539.3,54650.7,3081,131.75,2.34,rising,26.3,NA,NA,NA,NA,TRUE
+consultations,2026-W45,week,region_5,sentinella_region,all,agegroup_ili_ari,all,3574.3,54866.4,3093,133.05,2.36,rising,26.7,NA,NA,NA,NA,TRUE
 consultations,2026-W45,week,region_6,sentinella_region,all,agegroup_ili_ari,all,1167.6,8743.8,714,205.86,2.52,rising,8.7,NA,NA,NA,NA,TRUE
-consultations,2026-W46,week,CH,country,all,agegroup_ili_ari,all,11366.9,217605.2,13522,124.54,2,rising,100,NA,NA,NA,NA,TRUE
-consultations,2026-W46,week,region_1,sentinella_region,all,agegroup_ili_ari,all,3601.7,34779.3,2366,184.02,2.7,rising,29.5,NA,NA,NA,NA,TRUE
-consultations,2026-W46,week,region_2,sentinella_region,all,agegroup_ili_ari,all,1697.7,45129.7,2820,113.01,1.81,rising,13.9,NA,NA,NA,NA,TRUE
-consultations,2026-W46,week,region_3,sentinella_region,all,agegroup_ili_ari,all,2524,34243.3,2091,163.54,2.68,rising,20.6,NA,NA,NA,NA,TRUE
+consultations,2026-W46,week,CH,country,all,agegroup_ili_ari,all,11287.5,219125.6,13616,123.67,1.99,rising,100,NA,NA,NA,NA,TRUE
+consultations,2026-W46,week,region_1,sentinella_region,all,agegroup_ili_ari,all,3513.6,35650,2423,179.52,2.64,rising,29,NA,NA,NA,NA,TRUE
+consultations,2026-W46,week,region_2,sentinella_region,all,agegroup_ili_ari,all,1697.7,45129.7,2820,113.01,1.81,rising,14,NA,NA,NA,NA,TRUE
+consultations,2026-W46,week,region_3,sentinella_region,all,agegroup_ili_ari,all,2524,34243.3,2091,163.54,2.68,rising,20.8,NA,NA,NA,NA,TRUE
 consultations,2026-W46,week,region_4,sentinella_region,all,agegroup_ili_ari,all,227.5,34448.2,1883,26.13,0.48,rising,1.9,NA,NA,NA,NA,TRUE
-consultations,2026-W46,week,region_5,sentinella_region,all,agegroup_ili_ari,all,2770.2,55278,3199,103.12,1.78,rising,22.7,NA,NA,NA,NA,TRUE
-consultations,2026-W46,week,region_6,sentinella_region,all,agegroup_ili_ari,all,1404.9,13726.5,1163,247.7,2.92,rising,11.5,NA,NA,NA,NA,TRUE
-consultations,2026-W47,week,CH,country,all,agegroup_ili_ari,all,14581.5,215328,13457,159.76,2.56,rising,100,NA,NA,NA,NA,TRUE
-consultations,2026-W47,week,region_1,sentinella_region,all,agegroup_ili_ari,all,4420.4,31436.3,2165,225.85,3.28,rising,27.7,NA,NA,NA,NA,TRUE
-consultations,2026-W47,week,region_2,sentinella_region,all,agegroup_ili_ari,all,2006.5,41924.6,2648,133.57,2.11,rising,12.6,NA,NA,NA,NA,TRUE
-consultations,2026-W47,week,region_3,sentinella_region,all,agegroup_ili_ari,all,3180.1,37370,2308,206.05,3.34,rising,19.9,NA,NA,NA,NA,TRUE
-consultations,2026-W47,week,region_4,sentinella_region,all,agegroup_ili_ari,all,402.1,38978.3,2141,46.18,0.84,rising,2.5,NA,NA,NA,NA,TRUE
-consultations,2026-W47,week,region_5,sentinella_region,all,agegroup_ili_ari,all,4537.6,52097.9,3037,168.91,2.9,rising,28.4,NA,NA,NA,NA,TRUE
-consultations,2026-W47,week,region_6,sentinella_region,all,agegroup_ili_ari,all,1426.2,13520.9,1158,251.46,2.94,rising,8.9,NA,NA,NA,NA,TRUE
-consultations,2026-W48,week,CH,country,all,agegroup_ili_ari,all,15197.6,188574.6,11482,166.51,2.73,rising,100,NA,NA,NA,NA,TRUE
-consultations,2026-W48,week,region_1,sentinella_region,all,agegroup_ili_ari,all,4419.8,29669.2,1989,225.82,3.37,rising,26.6,NA,NA,NA,NA,TRUE
-consultations,2026-W48,week,region_2,sentinella_region,all,agegroup_ili_ari,all,2108.8,39893.1,2476,140.38,2.26,rising,12.7,NA,NA,NA,NA,TRUE
-consultations,2026-W48,week,region_3,sentinella_region,all,agegroup_ili_ari,all,3909.4,27635.2,1648,253.3,4.25,rising,23.5,NA,NA,NA,NA,TRUE
-consultations,2026-W48,week,region_4,sentinella_region,all,agegroup_ili_ari,all,562,35637.2,1899,64.54,1.21,rising,3.4,NA,NA,NA,NA,TRUE
-consultations,2026-W48,week,region_5,sentinella_region,all,agegroup_ili_ari,all,4130.4,44876.9,2560,153.75,2.7,rising,24.8,NA,NA,NA,NA,TRUE
-consultations,2026-W48,week,region_6,sentinella_region,all,agegroup_ili_ari,all,1514.2,10863.1,910,266.96,3.19,rising,9.1,NA,NA,NA,NA,TRUE
+consultations,2026-W46,week,region_5,sentinella_region,all,agegroup_ili_ari,all,2738,55927.8,3236,101.92,1.76,rising,22.6,NA,NA,NA,NA,TRUE
+consultations,2026-W46,week,region_6,sentinella_region,all,agegroup_ili_ari,all,1404.9,13726.5,1163,247.7,2.92,rising,11.6,NA,NA,NA,NA,TRUE
+consultations,2026-W47,week,CH,country,all,agegroup_ili_ari,all,14243.8,221704.1,13848,156.06,2.5,rising,100,NA,NA,NA,NA,TRUE
+consultations,2026-W47,week,region_1,sentinella_region,all,agegroup_ili_ari,all,4420.4,31436.3,2165,225.85,3.28,rising,28.3,NA,NA,NA,NA,TRUE
+consultations,2026-W47,week,region_2,sentinella_region,all,agegroup_ili_ari,all,1934.1,43494,2744,128.75,2.04,rising,12.4,NA,NA,NA,NA,TRUE
+consultations,2026-W47,week,region_3,sentinella_region,all,agegroup_ili_ari,all,3126.9,38005.1,2353,202.6,3.27,rising,20,NA,NA,NA,NA,TRUE
+consultations,2026-W47,week,region_4,sentinella_region,all,agegroup_ili_ari,all,402.1,38978.3,2141,46.18,0.84,rising,2.6,NA,NA,NA,NA,TRUE
+consultations,2026-W47,week,region_5,sentinella_region,all,agegroup_ili_ari,all,4329.7,55840.6,3251,161.17,2.77,rising,27.8,NA,NA,NA,NA,TRUE
+consultations,2026-W47,week,region_6,sentinella_region,all,agegroup_ili_ari,all,1382.4,13949.7,1194,243.73,2.85,rising,8.9,NA,NA,NA,NA,TRUE
+consultations,2026-W48,week,CH,country,all,agegroup_ili_ari,all,14667.3,215307.2,13108,160.7,2.64,rising,100,NA,NA,NA,NA,TRUE
+consultations,2026-W48,week,region_1,sentinella_region,all,agegroup_ili_ari,all,4469.1,34159.1,2283,228.34,3.42,rising,28,NA,NA,NA,NA,TRUE
+consultations,2026-W48,week,region_2,sentinella_region,all,agegroup_ili_ari,all,1936.2,44999.7,2780,128.89,2.09,rising,12.1,NA,NA,NA,NA,TRUE
+consultations,2026-W48,week,region_3,sentinella_region,all,agegroup_ili_ari,all,3105.1,36283.5,2194,201.19,3.33,rising,19.4,NA,NA,NA,NA,TRUE
+consultations,2026-W48,week,region_4,sentinella_region,all,agegroup_ili_ari,all,531.8,37657.2,2005,61.08,1.15,rising,3.3,NA,NA,NA,NA,TRUE
+consultations,2026-W48,week,region_5,sentinella_region,all,agegroup_ili_ari,all,4329.7,50878.6,2894,161.17,2.83,rising,27.1,NA,NA,NA,NA,TRUE
+consultations,2026-W48,week,region_6,sentinella_region,all,agegroup_ili_ari,all,1602.1,11329.1,952,282.46,3.36,rising,10,NA,NA,NA,NA,TRUE
+consultations,2026-W49,week,CH,country,all,agegroup_ili_ari,all,16532,191576.4,11746,181.13,2.95,rising,100,NA,NA,NA,NA,TRUE
+consultations,2026-W49,week,region_1,sentinella_region,all,agegroup_ili_ari,all,4457.4,29419.3,1999,227.74,3.35,rising,24.5,NA,NA,NA,NA,TRUE
+consultations,2026-W49,week,region_2,sentinella_region,all,agegroup_ili_ari,all,2146.1,37098.5,2317,142.86,2.29,rising,11.8,NA,NA,NA,NA,TRUE
+consultations,2026-W49,week,region_3,sentinella_region,all,agegroup_ili_ari,all,3527.1,31943.4,1965,228.53,3.72,rising,19.4,NA,NA,NA,NA,TRUE
+consultations,2026-W49,week,region_4,sentinella_region,all,agegroup_ili_ari,all,617.6,33835.9,1829,70.93,1.31,rising,3.4,NA,NA,NA,NA,TRUE
+consultations,2026-W49,week,region_5,sentinella_region,all,agegroup_ili_ari,all,5195.8,51704.2,2986,193.41,3.35,rising,28.6,NA,NA,NA,NA,TRUE
+consultations,2026-W49,week,region_6,sentinella_region,all,agegroup_ili_ari,all,2246.3,7575,650,396.04,4.62,rising,12.3,NA,NA,NA,NA,TRUE
 consultations,2020-W10,week,CH,country,0 - 4,agegroup_ili_ari,all,NA,11100.8,1125.2,NA,NA,NA,NA,NA,NA,NA,NA,TRUE
 consultations,2020-W10,week,CH,country,15 - 29,agegroup_ili_ari,all,NA,29265.4,1383.2,NA,NA,NA,NA,NA,NA,NA,NA,TRUE
 consultations,2020-W10,week,CH,country,30 - 64,agegroup_ili_ari,all,NA,81953.2,4780.7,NA,NA,NA,NA,NA,NA,NA,NA,TRUE
@@ -4193,36 +4200,41 @@ consultations,2026-W42,week,CH,country,15 - 29,agegroup_ili_ari,all,1902.8,34904
 consultations,2026-W42,week,CH,country,30 - 64,agegroup_ili_ari,all,3668.6,109015.9,4182.6,81.64,2.13,NA,43.8,NA,NA,NA,NA,TRUE
 consultations,2026-W42,week,CH,country,5 - 14,agegroup_ili_ari,all,916.1,19287.1,802.6,98.51,2.37,NA,10.9,NA,NA,NA,NA,TRUE
 consultations,2026-W42,week,CH,country,65+,agegroup_ili_ari,all,1109.8,44256.6,3784.6,61.01,0.71,NA,13.3,NA,NA,NA,NA,TRUE
-consultations,2026-W43,week,CH,country,0 - 4,agegroup_ili_ari,all,1676.6,8434.8,823.1,403.09,4.13,NA,17.6,NA,NA,NA,NA,TRUE
-consultations,2026-W43,week,CH,country,15 - 29,agegroup_ili_ari,all,1512.5,36925.3,1421.2,100.2,2.6,NA,15.9,NA,NA,NA,NA,TRUE
-consultations,2026-W43,week,CH,country,30 - 64,agegroup_ili_ari,all,4251.9,116250.4,5163.3,94.62,2.13,NA,44.7,NA,NA,NA,NA,TRUE
-consultations,2026-W43,week,CH,country,5 - 14,agegroup_ili_ari,all,635.9,19012.6,923.1,68.38,1.41,NA,6.7,NA,NA,NA,NA,TRUE
-consultations,2026-W43,week,CH,country,65+,agegroup_ili_ari,all,1443.3,46634.6,4628.3,79.34,0.8,NA,15.2,NA,NA,NA,NA,TRUE
-consultations,2026-W44,week,CH,country,0 - 4,agegroup_ili_ari,all,1238.8,8394,858.3,297.83,2.91,NA,12.9,NA,NA,NA,NA,TRUE
-consultations,2026-W44,week,CH,country,15 - 29,agegroup_ili_ari,all,2224.8,37317,1537.1,147.39,3.58,NA,23.2,NA,NA,NA,NA,TRUE
-consultations,2026-W44,week,CH,country,30 - 64,agegroup_ili_ari,all,4064.5,116084.6,5603.6,90.45,1.87,NA,42.3,NA,NA,NA,NA,TRUE
-consultations,2026-W44,week,CH,country,5 - 14,agegroup_ili_ari,all,589.3,18935.5,953.7,63.37,1.26,NA,6.1,NA,NA,NA,NA,TRUE
-consultations,2026-W44,week,CH,country,65+,agegroup_ili_ari,all,1491.1,46360.5,4998.3,81.97,0.76,NA,15.5,NA,NA,NA,NA,TRUE
-consultations,2026-W45,week,CH,country,0 - 4,agegroup_ili_ari,all,1507.2,8555.1,883.6,362.36,3.51,NA,11.8,NA,NA,NA,NA,TRUE
-consultations,2026-W45,week,CH,country,15 - 29,agegroup_ili_ari,all,3260.4,35648.4,1431.3,216,5.38,NA,25.5,NA,NA,NA,NA,TRUE
-consultations,2026-W45,week,CH,country,30 - 64,agegroup_ili_ari,all,4892.2,110218.9,5138.1,108.87,2.34,NA,38.3,NA,NA,NA,NA,TRUE
-consultations,2026-W45,week,CH,country,5 - 14,agegroup_ili_ari,all,1366.6,19052.6,940.3,146.96,2.98,NA,10.7,NA,NA,NA,NA,TRUE
-consultations,2026-W45,week,CH,country,65+,agegroup_ili_ari,all,1741.8,43865,4554.8,95.75,0.92,NA,13.6,NA,NA,NA,NA,TRUE
-consultations,2026-W46,week,CH,country,0 - 4,agegroup_ili_ari,all,2226.8,8592,981.5,535.38,4.69,NA,18.9,NA,NA,NA,NA,TRUE
-consultations,2026-W46,week,CH,country,15 - 29,agegroup_ili_ari,all,2078,35592.9,1481.6,137.67,3.31,NA,17.7,NA,NA,NA,NA,TRUE
-consultations,2026-W46,week,CH,country,30 - 64,agegroup_ili_ari,all,3958.4,110114,5273.7,88.09,1.84,NA,33.7,NA,NA,NA,NA,TRUE
-consultations,2026-W46,week,CH,country,5 - 14,agegroup_ili_ari,all,1639.1,19289.3,1069.7,176.26,3.18,NA,13.9,NA,NA,NA,NA,TRUE
-consultations,2026-W46,week,CH,country,65+,agegroup_ili_ari,all,1859.7,44016.9,4715.6,102.23,0.95,NA,15.8,NA,NA,NA,NA,TRUE
-consultations,2026-W47,week,CH,country,0 - 4,agegroup_ili_ari,all,2065,9265.4,1075.6,496.47,4.28,NA,14,NA,NA,NA,NA,TRUE
-consultations,2026-W47,week,CH,country,15 - 29,agegroup_ili_ari,all,3403.5,35036.2,1482.6,225.48,5.33,NA,23.1,NA,NA,NA,NA,TRUE
-consultations,2026-W47,week,CH,country,30 - 64,agegroup_ili_ari,all,5605.3,107424.7,5147,124.74,2.6,NA,38,NA,NA,NA,NA,TRUE
-consultations,2026-W47,week,CH,country,5 - 14,agegroup_ili_ari,all,1351,20649.7,1169.5,145.28,2.57,NA,9.2,NA,NA,NA,NA,TRUE
-consultations,2026-W47,week,CH,country,65+,agegroup_ili_ari,all,2329.4,42951.9,4582.4,128.05,1.2,NA,15.8,NA,NA,NA,NA,TRUE
-consultations,2026-W48,week,CH,country,0 - 4,agegroup_ili_ari,all,2425.1,8232.6,945.6,583.05,5.08,NA,15.8,NA,NA,NA,NA,TRUE
-consultations,2026-W48,week,CH,country,15 - 29,agegroup_ili_ari,all,2919.4,30505.9,1251.7,193.41,4.71,NA,19,NA,NA,NA,NA,TRUE
-consultations,2026-W48,week,CH,country,30 - 64,agegroup_ili_ari,all,6885.6,93976,4380.8,153.23,3.29,NA,44.9,NA,NA,NA,NA,TRUE
-consultations,2026-W48,week,CH,country,5 - 14,agegroup_ili_ari,all,1063.2,18367.2,1024.3,114.33,2.05,NA,6.9,NA,NA,NA,NA,TRUE
-consultations,2026-W48,week,CH,country,65+,agegroup_ili_ari,all,2037.8,37492.9,3879.5,112.02,1.08,NA,13.3,NA,NA,NA,NA,TRUE
+consultations,2026-W43,week,CH,country,0 - 4,agegroup_ili_ari,all,1676.6,8434.8,823.1,403.09,4.13,NA,17.5,NA,NA,NA,NA,TRUE
+consultations,2026-W43,week,CH,country,15 - 29,agegroup_ili_ari,all,1553.4,36925.3,1421.2,102.91,2.67,NA,16.2,NA,NA,NA,NA,TRUE
+consultations,2026-W43,week,CH,country,30 - 64,agegroup_ili_ari,all,4290.5,116250.4,5163.3,95.48,2.15,NA,44.7,NA,NA,NA,NA,TRUE
+consultations,2026-W43,week,CH,country,5 - 14,agegroup_ili_ari,all,635.9,19012.6,923.1,68.38,1.41,NA,6.6,NA,NA,NA,NA,TRUE
+consultations,2026-W43,week,CH,country,65+,agegroup_ili_ari,all,1443.3,46634.6,4628.3,79.34,0.8,NA,15,NA,NA,NA,NA,TRUE
+consultations,2026-W44,week,CH,country,0 - 4,agegroup_ili_ari,all,1238.7,8394.6,858.4,297.81,2.91,NA,12.9,NA,NA,NA,NA,TRUE
+consultations,2026-W44,week,CH,country,15 - 29,agegroup_ili_ari,all,2220.5,37385.9,1539.9,147.11,3.57,NA,23.2,NA,NA,NA,NA,TRUE
+consultations,2026-W44,week,CH,country,30 - 64,agegroup_ili_ari,all,4055,116357.3,5616.6,90.24,1.87,NA,42.3,NA,NA,NA,NA,TRUE
+consultations,2026-W44,week,CH,country,5 - 14,agegroup_ili_ari,all,589.2,18940.3,953.9,63.36,1.26,NA,6.1,NA,NA,NA,NA,TRUE
+consultations,2026-W44,week,CH,country,65+,agegroup_ili_ari,all,1487.5,46473.7,5010.2,81.77,0.76,NA,15.5,NA,NA,NA,NA,TRUE
+consultations,2026-W45,week,CH,country,0 - 4,agegroup_ili_ari,all,1506.3,8559.9,884.3,362.15,3.51,NA,11.8,NA,NA,NA,NA,TRUE
+consultations,2026-W45,week,CH,country,15 - 29,agegroup_ili_ari,all,3240.9,35861.7,1439.7,214.71,5.35,NA,25.4,NA,NA,NA,NA,TRUE
+consultations,2026-W45,week,CH,country,30 - 64,agegroup_ili_ari,all,4903,110900.8,5172.6,109.11,2.34,NA,38.5,NA,NA,NA,NA,TRUE
+consultations,2026-W45,week,CH,country,5 - 14,agegroup_ili_ari,all,1365.2,19072,941.5,146.81,2.97,NA,10.7,NA,NA,NA,NA,TRUE
+consultations,2026-W45,week,CH,country,65+,agegroup_ili_ari,all,1732,44115.2,4583,95.21,0.92,NA,13.6,NA,NA,NA,NA,TRUE
+consultations,2026-W46,week,CH,country,0 - 4,agegroup_ili_ari,all,2225,8598.9,982.3,534.95,4.68,NA,19,NA,NA,NA,NA,TRUE
+consultations,2026-W46,week,CH,country,15 - 29,agegroup_ili_ari,all,2062.2,35866.2,1492.1,136.62,3.28,NA,17.6,NA,NA,NA,NA,TRUE
+consultations,2026-W46,week,CH,country,30 - 64,agegroup_ili_ari,all,3927,111000.9,5317.9,87.39,1.82,NA,33.6,NA,NA,NA,NA,TRUE
+consultations,2026-W46,week,CH,country,5 - 14,agegroup_ili_ari,all,1636.8,19316.6,1071.3,176.01,3.17,NA,14,NA,NA,NA,NA,TRUE
+consultations,2026-W46,week,CH,country,65+,agegroup_ili_ari,all,1846,44343,4752.4,101.48,0.95,NA,15.8,NA,NA,NA,NA,TRUE
+consultations,2026-W47,week,CH,country,0 - 4,agegroup_ili_ari,all,2023,9457.4,1095.5,486.39,4.2,NA,14,NA,NA,NA,NA,TRUE
+consultations,2026-W47,week,CH,country,15 - 29,agegroup_ili_ari,all,3341.1,36142.1,1527.8,221.35,5.24,NA,23.2,NA,NA,NA,NA,TRUE
+consultations,2026-W47,week,CH,country,30 - 64,agegroup_ili_ari,all,5477.7,110743.3,5303.1,121.9,2.55,NA,38,NA,NA,NA,NA,TRUE
+consultations,2026-W47,week,CH,country,5 - 14,agegroup_ili_ari,all,1322.8,21089.6,1193,142.25,2.51,NA,9.2,NA,NA,NA,NA,TRUE
+consultations,2026-W47,week,CH,country,65+,agegroup_ili_ari,all,2259.9,44271.7,4728.6,124.23,1.16,NA,15.7,NA,NA,NA,NA,TRUE
+consultations,2026-W48,week,CH,country,0 - 4,agegroup_ili_ari,all,2284.9,9465.8,1078.8,549.34,4.82,NA,15.5,NA,NA,NA,NA,TRUE
+consultations,2026-W48,week,CH,country,15 - 29,agegroup_ili_ari,all,2800.6,35032.3,1447.7,185.54,4.49,NA,18.9,NA,NA,NA,NA,TRUE
+consultations,2026-W48,week,CH,country,30 - 64,agegroup_ili_ari,all,6549,107037.7,4986.7,145.74,3.13,NA,44.3,NA,NA,NA,NA,TRUE
+consultations,2026-W48,week,CH,country,5 - 14,agegroup_ili_ari,all,1190.4,21091.5,1178.2,128.01,2.29,NA,8.1,NA,NA,NA,NA,TRUE
+consultations,2026-W48,week,CH,country,65+,agegroup_ili_ari,all,1960.6,42679.9,4416.6,107.78,1.04,NA,13.3,NA,NA,NA,NA,TRUE
+consultations,2026-W49,week,CH,country,0 - 4,agegroup_ili_ari,all,2172,7851.3,903.2,522.21,4.54,NA,12.9,NA,NA,NA,NA,TRUE
+consultations,2026-W49,week,CH,country,15 - 29,agegroup_ili_ari,all,2989.3,31306.7,1299.3,198.04,4.77,NA,17.8,NA,NA,NA,NA,TRUE
+consultations,2026-W49,week,CH,country,30 - 64,agegroup_ili_ari,all,7121,96551.2,4547.8,158.47,3.36,NA,42.4,NA,NA,NA,NA,TRUE
+consultations,2026-W49,week,CH,country,5 - 14,agegroup_ili_ari,all,1848.6,17606.6,996.4,198.79,3.51,NA,11,NA,NA,NA,NA,TRUE
+consultations,2026-W49,week,CH,country,65+,agegroup_ili_ari,all,2662.4,38260.6,3999.3,146.36,1.4,NA,15.9,NA,NA,NA,NA,TRUE
 consultations,2020-W10,week,CH,country,all,agegroup_ili_ari,female,NA,87830.2,6410.7,NA,NA,NA,NA,NA,NA,NA,NA,TRUE
 consultations,2020-W10,week,CH,country,all,agegroup_ili_ari,male,NA,86716.2,5917.3,NA,NA,NA,NA,NA,NA,NA,NA,TRUE
 consultations,2020-W11,week,CH,country,all,agegroup_ili_ari,female,NA,92229.9,6813.2,NA,NA,NA,NA,NA,NA,NA,NA,TRUE
@@ -4915,18 +4927,20 @@ consultations,2026-W41,week,CH,country,all,agegroup_ili_ari,female,4771.5,112010
 consultations,2026-W41,week,CH,country,all,agegroup_ili_ari,male,4203.5,110661.6,4741.1,92.17,2.15,NA,46.8,NA,NA,NA,NA,TRUE
 consultations,2026-W42,week,CH,country,all,agegroup_ili_ari,female,4965,108574,5622.4,107.76,2.08,NA,60,NA,NA,NA,NA,TRUE
 consultations,2026-W42,week,CH,country,all,agegroup_ili_ari,male,3310,107473.5,5043.6,72.58,1.55,NA,40,NA,NA,NA,NA,TRUE
-consultations,2026-W43,week,CH,country,all,agegroup_ili_ari,female,5004.6,114161.7,6843.3,108.62,1.81,NA,53.7,NA,NA,NA,NA,TRUE
-consultations,2026-W43,week,CH,country,all,agegroup_ili_ari,male,4314.7,113096.1,6115.7,94.61,1.75,NA,46.3,NA,NA,NA,NA,TRUE
-consultations,2026-W44,week,CH,country,all,agegroup_ili_ari,female,5244.2,114215.5,7394.3,113.82,1.76,NA,55.3,NA,NA,NA,NA,TRUE
-consultations,2026-W44,week,CH,country,all,agegroup_ili_ari,male,4242.2,112876.1,6556.7,93.02,1.6,NA,44.7,NA,NA,NA,NA,TRUE
-consultations,2026-W45,week,CH,country,all,agegroup_ili_ari,female,6497,109210.2,6849.9,141.01,2.25,NA,51.7,NA,NA,NA,NA,TRUE
-consultations,2026-W45,week,CH,country,all,agegroup_ili_ari,male,6073.3,108129.8,6098.1,133.17,2.36,NA,48.3,NA,NA,NA,NA,TRUE
-consultations,2026-W46,week,CH,country,all,agegroup_ili_ari,female,6191.5,109390,7154.5,134.38,2.05,NA,54.2,NA,NA,NA,NA,TRUE
-consultations,2026-W46,week,CH,country,all,agegroup_ili_ari,male,5225.9,108215.2,6367.5,114.59,1.95,NA,45.8,NA,NA,NA,NA,TRUE
-consultations,2026-W47,week,CH,country,all,agegroup_ili_ari,female,8052.9,108132.9,7086.4,174.78,2.67,NA,55,NA,NA,NA,NA,TRUE
-consultations,2026-W47,week,CH,country,all,agegroup_ili_ari,male,6594.6,107195,6370.6,144.6,2.43,NA,45,NA,NA,NA,NA,TRUE
-consultations,2026-W48,week,CH,country,all,agegroup_ili_ari,female,8023.4,94749.3,6055.7,174.14,2.72,NA,52.6,NA,NA,NA,NA,TRUE
-consultations,2026-W48,week,CH,country,all,agegroup_ili_ari,male,7242.6,93825.3,5426.3,158.81,2.75,NA,47.4,NA,NA,NA,NA,TRUE
+consultations,2026-W43,week,CH,country,all,agegroup_ili_ari,female,5044.7,114161.7,6843.3,109.49,1.83,NA,53.7,NA,NA,NA,NA,TRUE
+consultations,2026-W43,week,CH,country,all,agegroup_ili_ari,male,4354.9,113096.1,6115.7,95.49,1.77,NA,46.3,NA,NA,NA,NA,TRUE
+consultations,2026-W44,week,CH,country,all,agegroup_ili_ari,female,5233.6,114448.7,7408.5,113.59,1.75,NA,55.3,NA,NA,NA,NA,TRUE
+consultations,2026-W44,week,CH,country,all,agegroup_ili_ari,male,4234,113103.1,6570.5,92.84,1.6,NA,44.7,NA,NA,NA,NA,TRUE
+consultations,2026-W45,week,CH,country,all,agegroup_ili_ari,female,6503.9,109807.1,6890.1,141.16,2.25,NA,51.8,NA,NA,NA,NA,TRUE
+consultations,2026-W45,week,CH,country,all,agegroup_ili_ari,male,6041.4,108702.5,6130.9,132.47,2.35,NA,48.2,NA,NA,NA,NA,TRUE
+consultations,2026-W46,week,CH,country,all,agegroup_ili_ari,female,6148.2,110161.4,7206,133.44,2.04,NA,54.2,NA,NA,NA,NA,TRUE
+consultations,2026-W46,week,CH,country,all,agegroup_ili_ari,male,5189.9,108964.2,6410,113.8,1.93,NA,45.8,NA,NA,NA,NA,TRUE
+consultations,2026-W47,week,CH,country,all,agegroup_ili_ari,female,7822.5,111323.7,7296.1,169.78,2.59,NA,54.7,NA,NA,NA,NA,TRUE
+consultations,2026-W47,week,CH,country,all,agegroup_ili_ari,male,6486.9,110380.3,6551.9,142.24,2.4,NA,45.3,NA,NA,NA,NA,TRUE
+consultations,2026-W48,week,CH,country,all,agegroup_ili_ari,female,7753.4,108155.9,6904.6,168.28,2.64,NA,52.6,NA,NA,NA,NA,TRUE
+consultations,2026-W48,week,CH,country,all,agegroup_ili_ari,male,6979.9,107151.3,6203.4,153.05,2.64,NA,47.4,NA,NA,NA,NA,TRUE
+consultations,2026-W49,week,CH,country,all,agegroup_ili_ari,female,8714.5,96227,6196.6,189.14,2.94,NA,52.5,NA,NA,NA,NA,TRUE
+consultations,2026-W49,week,CH,country,all,agegroup_ili_ari,male,7892,95349.4,5549.4,173.05,2.97,NA,47.5,NA,NA,NA,NA,TRUE
 consultations,2020-W10,week,CH,country,all,agegroup_ili_ari,unknown,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,TRUE
 consultations,2020-W11,week,CH,country,all,agegroup_ili_ari,unknown,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,TRUE
 consultations,2020-W12,week,CH,country,all,agegroup_ili_ari,unknown,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,TRUE
@@ -5279,6 +5293,7 @@ consultations,2026-W45,week,CH,country,all,agegroup_ili_ari,unknown,NA,NA,NA,NA,
 consultations,2026-W46,week,CH,country,all,agegroup_ili_ari,unknown,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,TRUE
 consultations,2026-W47,week,CH,country,all,agegroup_ili_ari,unknown,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,TRUE
 consultations,2026-W48,week,CH,country,all,agegroup_ili_ari,unknown,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,TRUE
+consultations,2026-W49,week,CH,country,all,agegroup_ili_ari,unknown,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,TRUE
 consultations,2020-M03,month,CH,country,all,agegroup_ili_ari,all,18944.6,172081.2,566796,218.5,0.066,NA,NA,NA,NA,NA,NA,TRUE
 consultations,2020-M04,month,CH,country,all,agegroup_ili_ari,all,40055.9,172081.2,566796,461.99,0.14,NA,NA,NA,NA,NA,NA,TRUE
 consultations,2020-M05,month,CH,country,all,agegroup_ili_ari,all,22672.8,172081.2,566796,261.5,0.079,NA,NA,NA,NA,NA,NA,TRUE
@@ -5349,16 +5364,17 @@ consultations,2025-M09,month,CH,country,all,agegroup_ili_ari,all,27574.9,193303.
 consultations,2025-M10,month,CH,country,all,agegroup_ili_ari,all,40322.7,193303.8,559769,441.79,0.153,rising,NA,NA,NA,NA,NA,TRUE
 consultations,2025-M11,month,CH,country,all,agegroup_ili_ari,all,48633,193303.8,559769,532.84,0.184,rising,NA,NA,NA,NA,NA,TRUE
 consultations,2025-M12,month,CH,country,all,agegroup_ili_ari,all,82676.2,193303.8,559769,905.83,0.313,rising,NA,NA,NA,NA,NA,TRUE
-consultations,2026-M01,month,CH,country,all,agegroup_ili_ari,all,112303.8,212363.7,614986.9,1230.44,0.425,rising,NA,NA,NA,NA,NA,TRUE
-consultations,2026-M02,month,CH,country,all,agegroup_ili_ari,all,60470.9,212363.7,614986.9,662.54,0.229,stagnant,NA,NA,NA,NA,NA,TRUE
-consultations,2026-M03,month,CH,country,all,agegroup_ili_ari,all,39755,212363.7,614986.9,435.57,0.15,falling,NA,NA,NA,NA,NA,TRUE
-consultations,2026-M04,month,CH,country,all,agegroup_ili_ari,all,30084.8,212363.7,614986.9,329.62,0.114,falling,NA,NA,NA,NA,NA,TRUE
-consultations,2026-M05,month,CH,country,all,agegroup_ili_ari,all,19297.5,212363.7,614986.9,211.43,0.073,falling,NA,NA,NA,NA,NA,TRUE
-consultations,2026-M06,month,CH,country,all,agegroup_ili_ari,all,19555.8,212363.7,614986.9,214.26,0.074,falling,NA,NA,NA,NA,NA,TRUE
-consultations,2026-M07,month,CH,country,all,agegroup_ili_ari,all,12248.6,212363.7,614986.9,134.2,0.046,falling,NA,NA,NA,NA,NA,TRUE
-consultations,2026-M08,month,CH,country,all,agegroup_ili_ari,all,13624.1,212363.7,614986.9,149.27,0.052,falling,NA,NA,NA,NA,NA,TRUE
-consultations,2026-M09,month,CH,country,all,agegroup_ili_ari,all,27592.2,212363.7,614986.9,302.31,0.104,stagnant,NA,NA,NA,NA,NA,TRUE
-consultations,2026-M10,month,CH,country,all,agegroup_ili_ari,all,44998.6,212363.7,614986.9,493.02,0.17,rising,NA,NA,NA,NA,NA,TRUE
+consultations,2026-M01,month,CH,country,all,agegroup_ili_ari,all,111836.5,213251.2,617445.5,1225.32,0.423,rising,NA,NA,NA,NA,NA,TRUE
+consultations,2026-M02,month,CH,country,all,agegroup_ili_ari,all,60219.9,213251.2,617445.5,659.79,0.228,stagnant,NA,NA,NA,NA,NA,TRUE
+consultations,2026-M03,month,CH,country,all,agegroup_ili_ari,all,39589.8,213251.2,617445.5,433.76,0.15,falling,NA,NA,NA,NA,NA,TRUE
+consultations,2026-M04,month,CH,country,all,agegroup_ili_ari,all,29959.8,213251.2,617445.5,328.25,0.113,falling,NA,NA,NA,NA,NA,TRUE
+consultations,2026-M05,month,CH,country,all,agegroup_ili_ari,all,19217.2,213251.2,617445.5,210.55,0.073,falling,NA,NA,NA,NA,NA,TRUE
+consultations,2026-M06,month,CH,country,all,agegroup_ili_ari,all,19473.6,213251.2,617445.5,213.36,0.074,falling,NA,NA,NA,NA,NA,TRUE
+consultations,2026-M07,month,CH,country,all,agegroup_ili_ari,all,12198.4,213251.2,617445.5,133.65,0.046,falling,NA,NA,NA,NA,NA,TRUE
+consultations,2026-M08,month,CH,country,all,agegroup_ili_ari,all,13567.5,213251.2,617445.5,148.65,0.051,falling,NA,NA,NA,NA,NA,TRUE
+consultations,2026-M09,month,CH,country,all,agegroup_ili_ari,all,27477.2,213251.2,617445.5,301.05,0.104,stagnant,NA,NA,NA,NA,NA,TRUE
+consultations,2026-M10,month,CH,country,all,agegroup_ili_ari,all,44897.2,213251.2,617445.5,491.91,0.17,rising,NA,NA,NA,NA,NA,TRUE
+consultations,2026-M11,month,CH,country,all,agegroup_ili_ari,all,54013.4,213251.2,617445.5,591.79,0.204,rising,NA,NA,NA,NA,NA,TRUE
 consultations,2020,year,CH,country,all,agegroup_ili_ari,all,660143.6,172081.2,566796,7613.85,2.312,NA,NA,NA,NA,NA,NA,TRUE
 consultations,2021,year,CH,country,all,agegroup_ili_ari,all,734540,195550.4,605347,8405.51,2.715,NA,NA,74396.4,791.66,10.4,NA,TRUE
 consultations,2022,year,CH,country,all,agegroup_ili_ari,all,842382.3,195294.5,574685,9555.82,3.247,rising,NA,107842.3,1150.31,13.7,NA,TRUE

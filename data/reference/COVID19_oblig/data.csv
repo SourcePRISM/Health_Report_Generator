@@ -9272,11 +9272,11 @@ cases,2026-W04,iso_week,CHFL,CHFL,all,agegroup_ili_ari,all,positive,all,247,9168
 cases,2026-W05,iso_week,AG,canton,all,agegroup_ili_ari,all,positive,all,15,743768,2.02,6.2,3.5,NA,NA,NA,NA,NA,TRUE
 cases,2026-W05,iso_week,AI,canton,all,agegroup_ili_ari,all,positive,all,0,16890,0,0,0,NA,NA,NA,NA,NA,TRUE
 cases,2026-W05,iso_week,AR,canton,all,agegroup_ili_ari,all,positive,all,1,57221,1.75,0.4,5.24,NA,NA,NA,NA,NA,TRUE
-cases,2026-W05,iso_week,BE,canton,all,agegroup_ili_ari,all,positive,all,29,1076127,2.69,12.1,5.39,NA,NA,NA,NA,NA,TRUE
+cases,2026-W05,iso_week,BE,canton,all,agegroup_ili_ari,all,positive,all,29,1076127,2.69,12,5.39,NA,NA,NA,NA,NA,TRUE
 cases,2026-W05,iso_week,BL,canton,all,agegroup_ili_ari,all,positive,all,12,303872,3.95,5,8.56,NA,NA,NA,NA,NA,TRUE
 cases,2026-W05,iso_week,BS,canton,all,agegroup_ili_ari,all,positive,all,19,204157,9.31,7.9,16.16,NA,NA,NA,NA,NA,TRUE
 cases,2026-W05,iso_week,FL,country,all,agegroup_ili_ari,all,positive,all,0,40886,0,0,0,stagnant,NA,NA,NA,NA,TRUE
-cases,2026-W05,iso_week,FR,canton,all,agegroup_ili_ari,all,positive,all,5,350918,1.42,2.1,3.13,NA,NA,NA,NA,NA,TRUE
+cases,2026-W05,iso_week,FR,canton,all,agegroup_ili_ari,all,positive,all,6,350918,1.71,2.5,3.42,NA,NA,NA,NA,NA,TRUE
 cases,2026-W05,iso_week,GE,canton,all,agegroup_ili_ari,all,positive,all,25,537084,4.65,10.4,9.5,NA,NA,NA,NA,NA,TRUE
 cases,2026-W05,iso_week,GL,canton,all,agegroup_ili_ari,all,positive,all,0,42451,0,0,0,NA,NA,NA,NA,NA,TRUE
 cases,2026-W05,iso_week,GR,canton,all,agegroup_ili_ari,all,positive,all,0,207400,0,0,1.45,NA,NA,NA,NA,NA,TRUE
@@ -9295,10 +9295,10 @@ cases,2026-W05,iso_week,UR,canton,all,agegroup_ili_ari,all,positive,all,0,38581,
 cases,2026-W05,iso_week,VD,canton,all,agegroup_ili_ari,all,positive,all,15,863650,1.74,6.2,4.75,NA,NA,NA,NA,NA,TRUE
 cases,2026-W05,iso_week,VS,canton,all,agegroup_ili_ari,all,positive,all,4,376113,1.06,1.7,2.66,NA,NA,NA,NA,NA,TRUE
 cases,2026-W05,iso_week,ZG,canton,all,agegroup_ili_ari,all,positive,all,4,135018,2.96,1.7,4.44,NA,NA,NA,NA,NA,TRUE
-cases,2026-W05,iso_week,ZH,canton,all,agegroup_ili_ari,all,positive,all,42,1632918,2.57,17.5,4.84,NA,NA,NA,NA,NA,TRUE
+cases,2026-W05,iso_week,ZH,canton,all,agegroup_ili_ari,all,positive,all,42,1632918,2.57,17.4,4.84,NA,NA,NA,NA,NA,TRUE
 cases,2026-W05,iso_week,unknown,canton,all,agegroup_ili_ari,all,positive,all,0,NA,NA,0,NA,NA,NA,NA,NA,NA,TRUE
-cases,2026-W05,iso_week,CH,country,all,agegroup_ili_ari,all,positive,all,240,9127125,2.63,100,5.34,falling,NA,NA,NA,NA,TRUE
-cases,2026-W05,iso_week,CHFL,CHFL,all,agegroup_ili_ari,all,positive,all,240,9168011,2.62,100,5.31,falling,NA,NA,NA,NA,TRUE
+cases,2026-W05,iso_week,CH,country,all,agegroup_ili_ari,all,positive,all,241,9127125,2.64,100,5.35,falling,NA,NA,NA,NA,TRUE
+cases,2026-W05,iso_week,CHFL,CHFL,all,agegroup_ili_ari,all,positive,all,241,9168011,2.63,100,5.32,falling,NA,NA,NA,NA,TRUE
 cases,2026-W06,iso_week,AG,canton,all,agegroup_ili_ari,all,positive,all,14,743768,1.88,7.2,3.9,NA,NA,NA,NA,NA,TRUE
 cases,2026-W06,iso_week,AI,canton,all,agegroup_ili_ari,all,positive,all,0,16890,0,0,0,NA,NA,NA,NA,NA,TRUE
 cases,2026-W06,iso_week,AR,canton,all,agegroup_ili_ari,all,positive,all,0,57221,0,0,1.75,NA,NA,NA,NA,NA,TRUE
@@ -9306,7 +9306,7 @@ cases,2026-W06,iso_week,BE,canton,all,agegroup_ili_ari,all,positive,all,21,10761
 cases,2026-W06,iso_week,BL,canton,all,agegroup_ili_ari,all,positive,all,11,303872,3.62,5.7,7.57,NA,NA,NA,NA,NA,TRUE
 cases,2026-W06,iso_week,BS,canton,all,agegroup_ili_ari,all,positive,all,6,204157,2.94,3.1,12.25,NA,NA,NA,NA,NA,TRUE
 cases,2026-W06,iso_week,FL,country,all,agegroup_ili_ari,all,positive,all,0,40886,0,0,0,stagnant,NA,NA,NA,NA,TRUE
-cases,2026-W06,iso_week,FR,canton,all,agegroup_ili_ari,all,positive,all,3,350918,0.85,1.5,2.28,NA,NA,NA,NA,NA,TRUE
+cases,2026-W06,iso_week,FR,canton,all,agegroup_ili_ari,all,positive,all,3,350918,0.85,1.5,2.56,NA,NA,NA,NA,NA,TRUE
 cases,2026-W06,iso_week,GE,canton,all,agegroup_ili_ari,all,positive,all,24,537084,4.47,12.4,9.12,NA,NA,NA,NA,NA,TRUE
 cases,2026-W06,iso_week,GL,canton,all,agegroup_ili_ari,all,positive,all,0,42451,0,0,0,NA,NA,NA,NA,NA,TRUE
 cases,2026-W06,iso_week,GR,canton,all,agegroup_ili_ari,all,positive,all,3,207400,1.45,1.5,1.45,NA,NA,NA,NA,NA,TRUE
@@ -9327,8 +9327,8 @@ cases,2026-W06,iso_week,VS,canton,all,agegroup_ili_ari,all,positive,all,5,376113
 cases,2026-W06,iso_week,ZG,canton,all,agegroup_ili_ari,all,positive,all,0,135018,0,0,2.96,NA,NA,NA,NA,NA,TRUE
 cases,2026-W06,iso_week,ZH,canton,all,agegroup_ili_ari,all,positive,all,26,1632918,1.59,13.4,4.16,NA,NA,NA,NA,NA,TRUE
 cases,2026-W06,iso_week,unknown,canton,all,agegroup_ili_ari,all,positive,all,0,NA,NA,0,NA,NA,NA,NA,NA,NA,TRUE
-cases,2026-W06,iso_week,CH,country,all,agegroup_ili_ari,all,positive,all,194,9127125,2.13,100,4.76,falling,NA,NA,NA,NA,TRUE
-cases,2026-W06,iso_week,CHFL,CHFL,all,agegroup_ili_ari,all,positive,all,194,9168011,2.12,100,4.73,falling,NA,NA,NA,NA,TRUE
+cases,2026-W06,iso_week,CH,country,all,agegroup_ili_ari,all,positive,all,194,9127125,2.13,100,4.77,falling,NA,NA,NA,NA,TRUE
+cases,2026-W06,iso_week,CHFL,CHFL,all,agegroup_ili_ari,all,positive,all,194,9168011,2.12,100,4.74,falling,NA,NA,NA,NA,TRUE
 cases,2026-W07,iso_week,AG,canton,all,agegroup_ili_ari,all,positive,all,12,743768,1.61,7,3.5,NA,NA,NA,NA,NA,TRUE
 cases,2026-W07,iso_week,AI,canton,all,agegroup_ili_ari,all,positive,all,0,16890,0,0,0,NA,NA,NA,NA,NA,TRUE
 cases,2026-W07,iso_week,AR,canton,all,agegroup_ili_ari,all,positive,all,0,57221,0,0,0,NA,NA,NA,NA,NA,TRUE
@@ -10532,12 +10532,12 @@ cases,2026-W46,iso_week,CHFL,CHFL,all,agegroup_ili_ari,all,positive,all,593,9168
 cases,2026-W47,iso_week,AG,canton,all,agegroup_ili_ari,all,positive,all,30,743768,4.03,4.4,8.87,NA,NA,NA,NA,NA,TRUE
 cases,2026-W47,iso_week,AI,canton,all,agegroup_ili_ari,all,positive,all,1,16890,5.92,0.1,5.92,NA,NA,NA,NA,NA,TRUE
 cases,2026-W47,iso_week,AR,canton,all,agegroup_ili_ari,all,positive,all,3,57221,5.24,0.4,5.24,NA,NA,NA,NA,NA,TRUE
-cases,2026-W47,iso_week,BE,canton,all,agegroup_ili_ari,all,positive,all,75,1076127,6.97,11.1,12.73,NA,NA,NA,NA,NA,TRUE
+cases,2026-W47,iso_week,BE,canton,all,agegroup_ili_ari,all,positive,all,75,1076127,6.97,11,12.73,NA,NA,NA,NA,NA,TRUE
 cases,2026-W47,iso_week,BL,canton,all,agegroup_ili_ari,all,positive,all,25,303872,8.23,3.7,16.45,NA,NA,NA,NA,NA,TRUE
-cases,2026-W47,iso_week,BS,canton,all,agegroup_ili_ari,all,positive,all,24,204157,11.76,3.6,26.94,NA,NA,NA,NA,NA,TRUE
+cases,2026-W47,iso_week,BS,canton,all,agegroup_ili_ari,all,positive,all,24,204157,11.76,3.5,26.94,NA,NA,NA,NA,NA,TRUE
 cases,2026-W47,iso_week,FL,country,all,agegroup_ili_ari,all,positive,all,1,40886,2.45,0.1,7.34,stagnant,NA,NA,NA,NA,TRUE
 cases,2026-W47,iso_week,FR,canton,all,agegroup_ili_ari,all,positive,all,21,350918,5.98,3.1,11.97,NA,NA,NA,NA,NA,TRUE
-cases,2026-W47,iso_week,GE,canton,all,agegroup_ili_ari,all,positive,all,69,537084,12.85,10.2,23.46,NA,NA,NA,NA,NA,TRUE
+cases,2026-W47,iso_week,GE,canton,all,agegroup_ili_ari,all,positive,all,76,537084,14.15,11.1,24.76,NA,NA,NA,NA,NA,TRUE
 cases,2026-W47,iso_week,GL,canton,all,agegroup_ili_ari,all,positive,all,1,42451,2.36,0.1,2.36,NA,NA,NA,NA,NA,TRUE
 cases,2026-W47,iso_week,GR,canton,all,agegroup_ili_ari,all,positive,all,7,207400,3.38,1,9.16,NA,NA,NA,NA,NA,TRUE
 cases,2026-W47,iso_week,JU,canton,all,agegroup_ili_ari,all,positive,all,11,75178,14.63,1.6,35.91,NA,NA,NA,NA,NA,TRUE
@@ -10545,50 +10545,80 @@ cases,2026-W47,iso_week,LU,canton,all,agegroup_ili_ari,all,positive,all,19,44150
 cases,2026-W47,iso_week,NE,canton,all,agegroup_ili_ari,all,positive,all,30,180365,16.63,4.4,33.82,NA,NA,NA,NA,NA,TRUE
 cases,2026-W47,iso_week,NW,canton,all,agegroup_ili_ari,all,positive,all,2,45664,4.38,0.3,6.57,NA,NA,NA,NA,NA,TRUE
 cases,2026-W47,iso_week,OW,canton,all,agegroup_ili_ari,all,positive,all,2,39879,5.02,0.3,5.02,NA,NA,NA,NA,NA,TRUE
-cases,2026-W47,iso_week,SG,canton,all,agegroup_ili_ari,all,positive,all,20,544040,3.68,3,6.43,NA,NA,NA,NA,NA,TRUE
+cases,2026-W47,iso_week,SG,canton,all,agegroup_ili_ari,all,positive,all,20,544040,3.68,2.9,6.43,NA,NA,NA,NA,NA,TRUE
 cases,2026-W47,iso_week,SH,canton,all,agegroup_ili_ari,all,positive,all,6,90087,6.66,0.9,13.32,NA,NA,NA,NA,NA,TRUE
-cases,2026-W47,iso_week,SO,canton,all,agegroup_ili_ari,all,positive,all,16,291583,5.49,2.4,9.6,NA,NA,NA,NA,NA,TRUE
+cases,2026-W47,iso_week,SO,canton,all,agegroup_ili_ari,all,positive,all,16,291583,5.49,2.3,9.6,NA,NA,NA,NA,NA,TRUE
 cases,2026-W47,iso_week,SZ,canton,all,agegroup_ili_ari,all,positive,all,4,170072,2.35,0.6,4.12,NA,NA,NA,NA,NA,TRUE
-cases,2026-W47,iso_week,TG,canton,all,agegroup_ili_ari,all,positive,all,14,302806,4.62,2.1,8.59,NA,NA,NA,NA,NA,TRUE
+cases,2026-W47,iso_week,TG,canton,all,agegroup_ili_ari,all,positive,all,14,302806,4.62,2,8.59,NA,NA,NA,NA,NA,TRUE
 cases,2026-W47,iso_week,TI,canton,all,agegroup_ili_ari,all,positive,all,36,359783,10.01,5.3,16.95,NA,NA,NA,NA,NA,TRUE
 cases,2026-W47,iso_week,UR,canton,all,agegroup_ili_ari,all,positive,all,1,38581,2.59,0.1,5.18,NA,NA,NA,NA,NA,TRUE
-cases,2026-W47,iso_week,VD,canton,all,agegroup_ili_ari,all,positive,all,135,863650,15.63,20,27.44,NA,NA,NA,NA,NA,TRUE
-cases,2026-W47,iso_week,VS,canton,all,agegroup_ili_ari,all,positive,all,52,376113,13.83,7.7,27.12,NA,NA,NA,NA,NA,TRUE
+cases,2026-W47,iso_week,VD,canton,all,agegroup_ili_ari,all,positive,all,135,863650,15.63,19.8,27.44,NA,NA,NA,NA,NA,TRUE
+cases,2026-W47,iso_week,VS,canton,all,agegroup_ili_ari,all,positive,all,52,376113,13.83,7.6,27.12,NA,NA,NA,NA,NA,TRUE
 cases,2026-W47,iso_week,ZG,canton,all,agegroup_ili_ari,all,positive,all,8,135018,5.93,1.2,8.15,NA,NA,NA,NA,NA,TRUE
-cases,2026-W47,iso_week,ZH,canton,all,agegroup_ili_ari,all,positive,all,64,1632918,3.92,9.5,7.17,NA,NA,NA,NA,NA,TRUE
+cases,2026-W47,iso_week,ZH,canton,all,agegroup_ili_ari,all,positive,all,64,1632918,3.92,9.4,7.17,NA,NA,NA,NA,NA,TRUE
 cases,2026-W47,iso_week,unknown,canton,all,agegroup_ili_ari,all,positive,all,0,NA,NA,0,NA,NA,NA,NA,NA,NA,TRUE
-cases,2026-W47,iso_week,CH,country,all,agegroup_ili_ari,all,positive,all,676,9127125,7.41,99.9,13.88,rising,NA,NA,NA,NA,TRUE
-cases,2026-W47,iso_week,CHFL,CHFL,all,agegroup_ili_ari,all,positive,all,677,9168011,7.38,100,13.85,rising,NA,NA,NA,NA,TRUE
-cases,2026-W48,iso_week,AG,canton,all,agegroup_ili_ari,all,positive,all,39,743768,5.24,6.1,9.28,NA,NA,NA,NA,NA,TRUE
-cases,2026-W48,iso_week,AI,canton,all,agegroup_ili_ari,all,positive,all,1,16890,5.92,0.2,11.84,NA,NA,NA,NA,NA,TRUE
+cases,2026-W47,iso_week,CH,country,all,agegroup_ili_ari,all,positive,all,683,9127125,7.48,99.9,13.96,rising,NA,NA,NA,NA,TRUE
+cases,2026-W47,iso_week,CHFL,CHFL,all,agegroup_ili_ari,all,positive,all,684,9168011,7.46,100,13.93,rising,NA,NA,NA,NA,TRUE
+cases,2026-W48,iso_week,AG,canton,all,agegroup_ili_ari,all,positive,all,39,743768,5.24,5.7,9.28,NA,NA,NA,NA,NA,TRUE
+cases,2026-W48,iso_week,AI,canton,all,agegroup_ili_ari,all,positive,all,1,16890,5.92,0.1,11.84,NA,NA,NA,NA,NA,TRUE
 cases,2026-W48,iso_week,AR,canton,all,agegroup_ili_ari,all,positive,all,2,57221,3.5,0.3,8.74,NA,NA,NA,NA,NA,TRUE
-cases,2026-W48,iso_week,BE,canton,all,agegroup_ili_ari,all,positive,all,67,1076127,6.23,10.5,13.2,NA,NA,NA,NA,NA,TRUE
-cases,2026-W48,iso_week,BL,canton,all,agegroup_ili_ari,all,positive,all,30,303872,9.87,4.7,18.1,NA,NA,NA,NA,NA,TRUE
-cases,2026-W48,iso_week,BS,canton,all,agegroup_ili_ari,all,positive,all,14,204157,6.86,2.2,18.61,NA,NA,NA,NA,NA,TRUE
-cases,2026-W48,iso_week,FL,country,all,agegroup_ili_ari,all,positive,all,3,40886,7.34,0.5,9.78,rising,NA,NA,NA,NA,TRUE
-cases,2026-W48,iso_week,FR,canton,all,agegroup_ili_ari,all,positive,all,29,350918,8.26,4.6,14.25,NA,NA,NA,NA,NA,TRUE
-cases,2026-W48,iso_week,GE,canton,all,agegroup_ili_ari,all,positive,all,18,537084,3.35,2.8,16.2,NA,NA,NA,NA,NA,TRUE
+cases,2026-W48,iso_week,BE,canton,all,agegroup_ili_ari,all,positive,all,67,1076127,6.23,9.7,13.2,NA,NA,NA,NA,NA,TRUE
+cases,2026-W48,iso_week,BL,canton,all,agegroup_ili_ari,all,positive,all,30,303872,9.87,4.4,18.1,NA,NA,NA,NA,NA,TRUE
+cases,2026-W48,iso_week,BS,canton,all,agegroup_ili_ari,all,positive,all,19,204157,9.31,2.8,21.06,NA,NA,NA,NA,NA,TRUE
+cases,2026-W48,iso_week,FL,country,all,agegroup_ili_ari,all,positive,all,3,40886,7.34,0.4,9.78,rising,NA,NA,NA,NA,TRUE
+cases,2026-W48,iso_week,FR,canton,all,agegroup_ili_ari,all,positive,all,29,350918,8.26,4.2,14.25,NA,NA,NA,NA,NA,TRUE
+cases,2026-W48,iso_week,GE,canton,all,agegroup_ili_ari,all,positive,all,55,537084,10.24,8,24.39,NA,NA,NA,NA,NA,TRUE
 cases,2026-W48,iso_week,GL,canton,all,agegroup_ili_ari,all,positive,all,0,42451,0,0,2.36,NA,NA,NA,NA,NA,TRUE
-cases,2026-W48,iso_week,GR,canton,all,agegroup_ili_ari,all,positive,all,14,207400,6.75,2.2,10.13,NA,NA,NA,NA,NA,TRUE
-cases,2026-W48,iso_week,JU,canton,all,agegroup_ili_ari,all,positive,all,22,75178,29.26,3.5,43.9,NA,NA,NA,NA,NA,TRUE
-cases,2026-W48,iso_week,LU,canton,all,agegroup_ili_ari,all,positive,all,38,441500,8.61,6,12.91,NA,NA,NA,NA,NA,TRUE
-cases,2026-W48,iso_week,NE,canton,all,agegroup_ili_ari,all,positive,all,32,180365,17.74,5,34.37,NA,NA,NA,NA,NA,TRUE
-cases,2026-W48,iso_week,NW,canton,all,agegroup_ili_ari,all,positive,all,3,45664,6.57,0.5,10.95,NA,NA,NA,NA,NA,TRUE
+cases,2026-W48,iso_week,GR,canton,all,agegroup_ili_ari,all,positive,all,14,207400,6.75,2,10.13,NA,NA,NA,NA,NA,TRUE
+cases,2026-W48,iso_week,JU,canton,all,agegroup_ili_ari,all,positive,all,22,75178,29.26,3.2,43.9,NA,NA,NA,NA,NA,TRUE
+cases,2026-W48,iso_week,LU,canton,all,agegroup_ili_ari,all,positive,all,38,441500,8.61,5.5,12.91,NA,NA,NA,NA,NA,TRUE
+cases,2026-W48,iso_week,NE,canton,all,agegroup_ili_ari,all,positive,all,32,180365,17.74,4.7,34.37,NA,NA,NA,NA,NA,TRUE
+cases,2026-W48,iso_week,NW,canton,all,agegroup_ili_ari,all,positive,all,3,45664,6.57,0.4,10.95,NA,NA,NA,NA,NA,TRUE
 cases,2026-W48,iso_week,OW,canton,all,agegroup_ili_ari,all,positive,all,4,39879,10.03,0.6,15.05,NA,NA,NA,NA,NA,TRUE
-cases,2026-W48,iso_week,SG,canton,all,agegroup_ili_ari,all,positive,all,24,544040,4.41,3.8,8.09,NA,NA,NA,NA,NA,TRUE
-cases,2026-W48,iso_week,SH,canton,all,agegroup_ili_ari,all,positive,all,5,90087,5.55,0.8,12.21,NA,NA,NA,NA,NA,TRUE
-cases,2026-W48,iso_week,SO,canton,all,agegroup_ili_ari,all,positive,all,19,291583,6.52,3,12,NA,NA,NA,NA,NA,TRUE
-cases,2026-W48,iso_week,SZ,canton,all,agegroup_ili_ari,all,positive,all,5,170072,2.94,0.8,5.29,NA,NA,NA,NA,NA,TRUE
-cases,2026-W48,iso_week,TG,canton,all,agegroup_ili_ari,all,positive,all,18,302806,5.94,2.8,10.57,NA,NA,NA,NA,NA,TRUE
-cases,2026-W48,iso_week,TI,canton,all,agegroup_ili_ari,all,positive,all,40,359783,11.12,6.3,21.12,NA,NA,NA,NA,NA,TRUE
+cases,2026-W48,iso_week,SG,canton,all,agegroup_ili_ari,all,positive,all,24,544040,4.41,3.5,8.09,NA,NA,NA,NA,NA,TRUE
+cases,2026-W48,iso_week,SH,canton,all,agegroup_ili_ari,all,positive,all,5,90087,5.55,0.7,12.21,NA,NA,NA,NA,NA,TRUE
+cases,2026-W48,iso_week,SO,canton,all,agegroup_ili_ari,all,positive,all,19,291583,6.52,2.8,12,NA,NA,NA,NA,NA,TRUE
+cases,2026-W48,iso_week,SZ,canton,all,agegroup_ili_ari,all,positive,all,5,170072,2.94,0.7,5.29,NA,NA,NA,NA,NA,TRUE
+cases,2026-W48,iso_week,TG,canton,all,agegroup_ili_ari,all,positive,all,18,302806,5.94,2.6,10.57,NA,NA,NA,NA,NA,TRUE
+cases,2026-W48,iso_week,TI,canton,all,agegroup_ili_ari,all,positive,all,43,359783,11.95,6.2,21.96,NA,NA,NA,NA,NA,TRUE
 cases,2026-W48,iso_week,UR,canton,all,agegroup_ili_ari,all,positive,all,0,38581,0,0,2.59,NA,NA,NA,NA,NA,TRUE
-cases,2026-W48,iso_week,VD,canton,all,agegroup_ili_ari,all,positive,all,105,863650,12.16,16.5,27.79,NA,NA,NA,NA,NA,TRUE
-cases,2026-W48,iso_week,VS,canton,all,agegroup_ili_ari,all,positive,all,47,376113,12.5,7.4,26.32,NA,NA,NA,NA,NA,TRUE
+cases,2026-W48,iso_week,VD,canton,all,agegroup_ili_ari,all,positive,all,108,863650,12.51,15.7,28.14,NA,NA,NA,NA,NA,TRUE
+cases,2026-W48,iso_week,VS,canton,all,agegroup_ili_ari,all,positive,all,47,376113,12.5,6.8,26.32,NA,NA,NA,NA,NA,TRUE
 cases,2026-W48,iso_week,ZG,canton,all,agegroup_ili_ari,all,positive,all,4,135018,2.96,0.6,8.89,NA,NA,NA,NA,NA,TRUE
-cases,2026-W48,iso_week,ZH,canton,all,agegroup_ili_ari,all,positive,all,56,1632918,3.43,8.8,7.35,NA,NA,NA,NA,NA,TRUE
+cases,2026-W48,iso_week,ZH,canton,all,agegroup_ili_ari,all,positive,all,60,1632918,3.67,8.7,7.59,NA,NA,NA,NA,NA,TRUE
 cases,2026-W48,iso_week,unknown,canton,all,agegroup_ili_ari,all,positive,all,0,NA,NA,0,NA,NA,NA,NA,NA,NA,TRUE
-cases,2026-W48,iso_week,CH,country,all,agegroup_ili_ari,all,positive,all,636,9127125,6.97,99.5,14.37,rising,NA,NA,NA,NA,TRUE
-cases,2026-W48,iso_week,CHFL,CHFL,all,agegroup_ili_ari,all,positive,all,639,9168011,6.97,100,14.35,rising,NA,NA,NA,NA,TRUE
+cases,2026-W48,iso_week,CH,country,all,agegroup_ili_ari,all,positive,all,688,9127125,7.54,99.6,15.02,rising,NA,NA,NA,NA,TRUE
+cases,2026-W48,iso_week,CHFL,CHFL,all,agegroup_ili_ari,all,positive,all,691,9168011,7.54,100,15,rising,NA,NA,NA,NA,TRUE
+cases,2026-W49,iso_week,AG,canton,all,agegroup_ili_ari,all,positive,all,57,743768,7.66,6.7,12.91,NA,NA,NA,NA,NA,TRUE
+cases,2026-W49,iso_week,AI,canton,all,agegroup_ili_ari,all,positive,all,0,16890,0,0,5.92,NA,NA,NA,NA,NA,TRUE
+cases,2026-W49,iso_week,AR,canton,all,agegroup_ili_ari,all,positive,all,2,57221,3.5,0.2,6.99,NA,NA,NA,NA,NA,TRUE
+cases,2026-W49,iso_week,BE,canton,all,agegroup_ili_ari,all,positive,all,99,1076127,9.2,11.6,15.43,NA,NA,NA,NA,NA,TRUE
+cases,2026-W49,iso_week,BL,canton,all,agegroup_ili_ari,all,positive,all,48,303872,15.8,5.6,25.67,NA,NA,NA,NA,NA,TRUE
+cases,2026-W49,iso_week,BS,canton,all,agegroup_ili_ari,all,positive,all,18,204157,8.82,2.1,18.12,NA,NA,NA,NA,NA,TRUE
+cases,2026-W49,iso_week,FL,country,all,agegroup_ili_ari,all,positive,all,4,40886,9.78,0.5,17.12,rising,NA,NA,NA,NA,TRUE
+cases,2026-W49,iso_week,FR,canton,all,agegroup_ili_ari,all,positive,all,27,350918,7.69,3.2,15.96,NA,NA,NA,NA,NA,TRUE
+cases,2026-W49,iso_week,GE,canton,all,agegroup_ili_ari,all,positive,all,23,537084,4.28,2.7,14.52,NA,NA,NA,NA,NA,TRUE
+cases,2026-W49,iso_week,GL,canton,all,agegroup_ili_ari,all,positive,all,2,42451,4.71,0.2,4.71,NA,NA,NA,NA,NA,TRUE
+cases,2026-W49,iso_week,GR,canton,all,agegroup_ili_ari,all,positive,all,22,207400,10.61,2.6,17.36,NA,NA,NA,NA,NA,TRUE
+cases,2026-W49,iso_week,JU,canton,all,agegroup_ili_ari,all,positive,all,17,75178,22.61,2,51.88,NA,NA,NA,NA,NA,TRUE
+cases,2026-W49,iso_week,LU,canton,all,agegroup_ili_ari,all,positive,all,41,441500,9.29,4.8,17.89,NA,NA,NA,NA,NA,TRUE
+cases,2026-W49,iso_week,NE,canton,all,agegroup_ili_ari,all,positive,all,42,180365,23.29,4.9,41.03,NA,NA,NA,NA,NA,TRUE
+cases,2026-W49,iso_week,NW,canton,all,agegroup_ili_ari,all,positive,all,4,45664,8.76,0.5,15.33,NA,NA,NA,NA,NA,TRUE
+cases,2026-W49,iso_week,OW,canton,all,agegroup_ili_ari,all,positive,all,3,39879,7.52,0.4,17.55,NA,NA,NA,NA,NA,TRUE
+cases,2026-W49,iso_week,SG,canton,all,agegroup_ili_ari,all,positive,all,21,544040,3.86,2.5,8.27,NA,NA,NA,NA,NA,TRUE
+cases,2026-W49,iso_week,SH,canton,all,agegroup_ili_ari,all,positive,all,4,90087,4.44,0.5,9.99,NA,NA,NA,NA,NA,TRUE
+cases,2026-W49,iso_week,SO,canton,all,agegroup_ili_ari,all,positive,all,31,291583,10.63,3.6,17.15,NA,NA,NA,NA,NA,TRUE
+cases,2026-W49,iso_week,SZ,canton,all,agegroup_ili_ari,all,positive,all,11,170072,6.47,1.3,9.41,NA,NA,NA,NA,NA,TRUE
+cases,2026-W49,iso_week,TG,canton,all,agegroup_ili_ari,all,positive,all,21,302806,6.94,2.5,12.88,NA,NA,NA,NA,NA,TRUE
+cases,2026-W49,iso_week,TI,canton,all,agegroup_ili_ari,all,positive,all,49,359783,13.62,5.8,25.57,NA,NA,NA,NA,NA,TRUE
+cases,2026-W49,iso_week,UR,canton,all,agegroup_ili_ari,all,positive,all,1,38581,2.59,0.1,2.59,NA,NA,NA,NA,NA,TRUE
+cases,2026-W49,iso_week,VD,canton,all,agegroup_ili_ari,all,positive,all,141,863650,16.33,16.6,28.83,NA,NA,NA,NA,NA,TRUE
+cases,2026-W49,iso_week,VS,canton,all,agegroup_ili_ari,all,positive,all,44,376113,11.7,5.2,24.19,NA,NA,NA,NA,NA,TRUE
+cases,2026-W49,iso_week,ZG,canton,all,agegroup_ili_ari,all,positive,all,12,135018,8.89,1.4,11.85,NA,NA,NA,NA,NA,TRUE
+cases,2026-W49,iso_week,ZH,canton,all,agegroup_ili_ari,all,positive,all,110,1632918,6.74,12.9,10.41,NA,NA,NA,NA,NA,TRUE
+cases,2026-W49,iso_week,unknown,canton,all,agegroup_ili_ari,all,positive,all,0,NA,NA,0,NA,NA,NA,NA,NA,NA,TRUE
+cases,2026-W49,iso_week,CH,country,all,agegroup_ili_ari,all,positive,all,850,9127125,9.31,99.5,16.85,rising,NA,NA,NA,NA,TRUE
+cases,2026-W49,iso_week,CHFL,CHFL,all,agegroup_ili_ari,all,positive,all,854,9168011,9.31,100,16.85,rising,NA,NA,NA,NA,TRUE
 cases,2020-W09,iso_week,CHFL,CHFL,0 - 4,agegroup_ili_ari,all,positive,all,2,439015,0.46,3.5,NA,NA,NA,NA,NA,NA,TRUE
 cases,2020-W09,iso_week,CHFL,CHFL,5 - 14,agegroup_ili_ari,all,positive,all,0,872951,0,0,NA,NA,NA,NA,NA,NA,TRUE
 cases,2020-W09,iso_week,CHFL,CHFL,15 - 29,agegroup_ili_ari,all,positive,all,17,1464613,1.16,29.8,NA,NA,NA,NA,NA,NA,TRUE
@@ -12444,16 +12474,16 @@ cases,2026-W04,iso_week,CHFL,CHFL,30 - 64,agegroup_ili_ari,all,positive,all,60,4
 cases,2026-W04,iso_week,CHFL,CHFL,65+,agegroup_ili_ari,all,positive,all,131,1819103,7.2,53,18.25,NA,NA,NA,NA,NA,TRUE
 cases,2026-W04,iso_week,CHFL,CHFL,unknown,agegroup_ili_ari,all,positive,all,0,NA,NA,0,NA,NA,NA,NA,NA,NA,TRUE
 cases,2026-W05,iso_week,CHFL,CHFL,0 - 4,agegroup_ili_ari,all,positive,all,37,415931,8.9,15.4,18.27,NA,NA,NA,NA,NA,TRUE
-cases,2026-W05,iso_week,CHFL,CHFL,5 - 14,agegroup_ili_ari,all,positive,all,10,929927,1.08,4.2,1.72,NA,NA,NA,NA,NA,TRUE
+cases,2026-W05,iso_week,CHFL,CHFL,5 - 14,agegroup_ili_ari,all,positive,all,10,929927,1.08,4.1,1.72,NA,NA,NA,NA,NA,TRUE
 cases,2026-W05,iso_week,CHFL,CHFL,15 - 29,agegroup_ili_ari,all,positive,all,8,1509433,0.53,3.3,1.26,NA,NA,NA,NA,NA,TRUE
-cases,2026-W05,iso_week,CHFL,CHFL,30 - 64,agegroup_ili_ari,all,positive,all,45,4493617,1,18.8,2.34,NA,NA,NA,NA,NA,TRUE
-cases,2026-W05,iso_week,CHFL,CHFL,65+,agegroup_ili_ari,all,positive,all,140,1819103,7.7,58.3,14.9,NA,NA,NA,NA,NA,TRUE
+cases,2026-W05,iso_week,CHFL,CHFL,30 - 64,agegroup_ili_ari,all,positive,all,45,4493617,1,18.7,2.34,NA,NA,NA,NA,NA,TRUE
+cases,2026-W05,iso_week,CHFL,CHFL,65+,agegroup_ili_ari,all,positive,all,141,1819103,7.75,58.5,14.95,NA,NA,NA,NA,NA,TRUE
 cases,2026-W05,iso_week,CHFL,CHFL,unknown,agegroup_ili_ari,all,positive,all,0,NA,NA,0,NA,NA,NA,NA,NA,NA,TRUE
 cases,2026-W06,iso_week,CHFL,CHFL,0 - 4,agegroup_ili_ari,all,positive,all,19,415931,4.57,9.8,13.46,NA,NA,NA,NA,NA,TRUE
 cases,2026-W06,iso_week,CHFL,CHFL,5 - 14,agegroup_ili_ari,all,positive,all,13,929927,1.4,6.7,2.47,NA,NA,NA,NA,NA,TRUE
 cases,2026-W06,iso_week,CHFL,CHFL,15 - 29,agegroup_ili_ari,all,positive,all,4,1509433,0.27,2.1,0.8,NA,NA,NA,NA,NA,TRUE
 cases,2026-W06,iso_week,CHFL,CHFL,30 - 64,agegroup_ili_ari,all,positive,all,41,4493617,0.91,21.1,1.91,NA,NA,NA,NA,NA,TRUE
-cases,2026-W06,iso_week,CHFL,CHFL,65+,agegroup_ili_ari,all,positive,all,117,1819103,6.43,60.3,14.13,NA,NA,NA,NA,NA,TRUE
+cases,2026-W06,iso_week,CHFL,CHFL,65+,agegroup_ili_ari,all,positive,all,117,1819103,6.43,60.3,14.18,NA,NA,NA,NA,NA,TRUE
 cases,2026-W06,iso_week,CHFL,CHFL,unknown,agegroup_ili_ari,all,positive,all,0,NA,NA,0,NA,NA,NA,NA,NA,NA,TRUE
 cases,2026-W07,iso_week,CHFL,CHFL,0 - 4,agegroup_ili_ari,all,positive,all,28,415931,6.73,16.3,11.3,NA,NA,NA,NA,NA,TRUE
 cases,2026-W07,iso_week,CHFL,CHFL,5 - 14,agegroup_ili_ari,all,positive,all,5,929927,0.54,2.9,1.94,NA,NA,NA,NA,NA,TRUE
@@ -12695,18 +12725,24 @@ cases,2026-W46,iso_week,CHFL,CHFL,15 - 29,agegroup_ili_ari,all,positive,all,18,1
 cases,2026-W46,iso_week,CHFL,CHFL,30 - 64,agegroup_ili_ari,all,positive,all,106,4493617,2.36,17.9,4.23,NA,NA,NA,NA,NA,TRUE
 cases,2026-W46,iso_week,CHFL,CHFL,65+,agegroup_ili_ari,all,positive,all,439,1819103,24.13,74,39.85,NA,NA,NA,NA,NA,TRUE
 cases,2026-W46,iso_week,CHFL,CHFL,unknown,agegroup_ili_ari,all,positive,all,0,NA,NA,0,NA,NA,NA,NA,NA,NA,TRUE
-cases,2026-W47,iso_week,CHFL,CHFL,0 - 4,agegroup_ili_ari,all,positive,all,29,415931,6.97,4.3,13.7,NA,NA,NA,NA,NA,TRUE
+cases,2026-W47,iso_week,CHFL,CHFL,0 - 4,agegroup_ili_ari,all,positive,all,29,415931,6.97,4.2,13.7,NA,NA,NA,NA,NA,TRUE
 cases,2026-W47,iso_week,CHFL,CHFL,5 - 14,agegroup_ili_ari,all,positive,all,5,929927,0.54,0.7,0.75,NA,NA,NA,NA,NA,TRUE
 cases,2026-W47,iso_week,CHFL,CHFL,15 - 29,agegroup_ili_ari,all,positive,all,24,1509433,1.59,3.5,2.78,NA,NA,NA,NA,NA,TRUE
-cases,2026-W47,iso_week,CHFL,CHFL,30 - 64,agegroup_ili_ari,all,positive,all,142,4493617,3.16,21,5.52,NA,NA,NA,NA,NA,TRUE
-cases,2026-W47,iso_week,CHFL,CHFL,65+,agegroup_ili_ari,all,positive,all,477,1819103,26.22,70.5,50.35,NA,NA,NA,NA,NA,TRUE
+cases,2026-W47,iso_week,CHFL,CHFL,30 - 64,agegroup_ili_ari,all,positive,all,142,4493617,3.16,20.8,5.52,NA,NA,NA,NA,NA,TRUE
+cases,2026-W47,iso_week,CHFL,CHFL,65+,agegroup_ili_ari,all,positive,all,484,1819103,26.61,70.8,50.74,NA,NA,NA,NA,NA,TRUE
 cases,2026-W47,iso_week,CHFL,CHFL,unknown,agegroup_ili_ari,all,positive,all,0,NA,NA,0,NA,NA,NA,NA,NA,NA,TRUE
-cases,2026-W48,iso_week,CHFL,CHFL,0 - 4,agegroup_ili_ari,all,positive,all,28,415931,6.73,4.4,13.7,NA,NA,NA,NA,NA,TRUE
+cases,2026-W48,iso_week,CHFL,CHFL,0 - 4,agegroup_ili_ari,all,positive,all,30,415931,7.21,4.3,14.19,NA,NA,NA,NA,NA,TRUE
 cases,2026-W48,iso_week,CHFL,CHFL,5 - 14,agegroup_ili_ari,all,positive,all,6,929927,0.65,0.9,1.18,NA,NA,NA,NA,NA,TRUE
-cases,2026-W48,iso_week,CHFL,CHFL,15 - 29,agegroup_ili_ari,all,positive,all,20,1509433,1.33,3.1,2.92,NA,NA,NA,NA,NA,TRUE
-cases,2026-W48,iso_week,CHFL,CHFL,30 - 64,agegroup_ili_ari,all,positive,all,133,4493617,2.96,20.8,6.12,NA,NA,NA,NA,NA,TRUE
-cases,2026-W48,iso_week,CHFL,CHFL,65+,agegroup_ili_ari,all,positive,all,452,1819103,24.85,70.7,51.07,NA,NA,NA,NA,NA,TRUE
+cases,2026-W48,iso_week,CHFL,CHFL,15 - 29,agegroup_ili_ari,all,positive,all,22,1509433,1.46,3.2,3.05,NA,NA,NA,NA,NA,TRUE
+cases,2026-W48,iso_week,CHFL,CHFL,30 - 64,agegroup_ili_ari,all,positive,all,149,4493617,3.32,21.6,6.48,NA,NA,NA,NA,NA,TRUE
+cases,2026-W48,iso_week,CHFL,CHFL,65+,agegroup_ili_ari,all,positive,all,484,1819103,26.61,70,53.21,NA,NA,NA,NA,NA,TRUE
 cases,2026-W48,iso_week,CHFL,CHFL,unknown,agegroup_ili_ari,all,positive,all,0,NA,NA,0,NA,NA,NA,NA,NA,NA,TRUE
+cases,2026-W49,iso_week,CHFL,CHFL,0 - 4,agegroup_ili_ari,all,positive,all,46,415931,11.06,5.4,18.27,NA,NA,NA,NA,NA,TRUE
+cases,2026-W49,iso_week,CHFL,CHFL,5 - 14,agegroup_ili_ari,all,positive,all,6,929927,0.65,0.7,1.29,NA,NA,NA,NA,NA,TRUE
+cases,2026-W49,iso_week,CHFL,CHFL,15 - 29,agegroup_ili_ari,all,positive,all,29,1509433,1.92,3.4,3.38,NA,NA,NA,NA,NA,TRUE
+cases,2026-W49,iso_week,CHFL,CHFL,30 - 64,agegroup_ili_ari,all,positive,all,193,4493617,4.29,22.6,7.61,NA,NA,NA,NA,NA,TRUE
+cases,2026-W49,iso_week,CHFL,CHFL,65+,agegroup_ili_ari,all,positive,all,580,1819103,31.88,67.9,58.49,NA,NA,NA,NA,NA,TRUE
+cases,2026-W49,iso_week,CHFL,CHFL,unknown,agegroup_ili_ari,all,positive,all,0,NA,NA,0,NA,NA,NA,NA,NA,NA,TRUE
 cases,2020-W09,iso_week,CHFL,CHFL,all,agegroup_ili_ari,male,positive,all,39,4321967,0.9,68.4,NA,NA,NA,NA,NA,NA,TRUE
 cases,2020-W09,iso_week,CHFL,CHFL,all,agegroup_ili_ari,unknown,positive,all,0,NA,NA,0,NA,NA,NA,NA,NA,NA,TRUE
 cases,2020-W09,iso_week,CHFL,CHFL,all,agegroup_ili_ari,female,positive,all,18,4387388,0.41,31.6,NA,NA,NA,NA,NA,NA,TRUE
@@ -13634,10 +13670,10 @@ cases,2026-W03,iso_week,CHFL,CHFL,all,agegroup_ili_ari,female,positive,all,155,4
 cases,2026-W04,iso_week,CHFL,CHFL,all,agegroup_ili_ari,male,positive,all,111,4560553,2.43,44.9,5.57,NA,NA,NA,NA,NA,TRUE
 cases,2026-W04,iso_week,CHFL,CHFL,all,agegroup_ili_ari,unknown,positive,all,0,NA,NA,0,NA,NA,NA,NA,NA,NA,TRUE
 cases,2026-W04,iso_week,CHFL,CHFL,all,agegroup_ili_ari,female,positive,all,136,4607458,2.95,55.1,6.32,NA,NA,NA,NA,NA,TRUE
-cases,2026-W05,iso_week,CHFL,CHFL,all,agegroup_ili_ari,male,positive,all,118,4560553,2.59,49.2,5.02,NA,NA,NA,NA,NA,TRUE
+cases,2026-W05,iso_week,CHFL,CHFL,all,agegroup_ili_ari,male,positive,all,119,4560553,2.61,49.4,5.04,NA,NA,NA,NA,NA,TRUE
 cases,2026-W05,iso_week,CHFL,CHFL,all,agegroup_ili_ari,unknown,positive,all,0,NA,NA,0,NA,NA,NA,NA,NA,NA,TRUE
-cases,2026-W05,iso_week,CHFL,CHFL,all,agegroup_ili_ari,female,positive,all,122,4607458,2.65,50.8,5.6,NA,NA,NA,NA,NA,TRUE
-cases,2026-W06,iso_week,CHFL,CHFL,all,agegroup_ili_ari,male,positive,all,90,4560553,1.97,46.4,4.56,NA,NA,NA,NA,NA,TRUE
+cases,2026-W05,iso_week,CHFL,CHFL,all,agegroup_ili_ari,female,positive,all,122,4607458,2.65,50.6,5.6,NA,NA,NA,NA,NA,TRUE
+cases,2026-W06,iso_week,CHFL,CHFL,all,agegroup_ili_ari,male,positive,all,90,4560553,1.97,46.4,4.58,NA,NA,NA,NA,NA,TRUE
 cases,2026-W06,iso_week,CHFL,CHFL,all,agegroup_ili_ari,unknown,positive,all,0,NA,NA,0,NA,NA,NA,NA,NA,NA,TRUE
 cases,2026-W06,iso_week,CHFL,CHFL,all,agegroup_ili_ari,female,positive,all,104,4607458,2.26,53.6,4.91,NA,NA,NA,NA,NA,TRUE
 cases,2026-W07,iso_week,CHFL,CHFL,all,agegroup_ili_ari,male,positive,all,85,4560553,1.86,49.4,3.84,NA,NA,NA,NA,NA,TRUE
@@ -13760,12 +13796,15 @@ cases,2026-W45,iso_week,CHFL,CHFL,all,agegroup_ili_ari,female,positive,all,211,4
 cases,2026-W46,iso_week,CHFL,CHFL,all,agegroup_ili_ari,male,positive,all,295,4560553,6.47,49.7,10.96,NA,NA,NA,NA,NA,TRUE
 cases,2026-W46,iso_week,CHFL,CHFL,all,agegroup_ili_ari,unknown,positive,all,1,NA,NA,0.2,NA,NA,NA,NA,NA,NA,TRUE
 cases,2026-W46,iso_week,CHFL,CHFL,all,agegroup_ili_ari,female,positive,all,297,4607458,6.45,50.1,11.03,NA,NA,NA,NA,NA,TRUE
-cases,2026-W47,iso_week,CHFL,CHFL,all,agegroup_ili_ari,male,positive,all,301,4560553,6.6,44.5,13.07,NA,NA,NA,NA,NA,TRUE
+cases,2026-W47,iso_week,CHFL,CHFL,all,agegroup_ili_ari,male,positive,all,306,4560553,6.71,44.7,13.18,NA,NA,NA,NA,NA,TRUE
 cases,2026-W47,iso_week,CHFL,CHFL,all,agegroup_ili_ari,unknown,positive,all,0,NA,NA,0,NA,NA,NA,NA,NA,NA,TRUE
-cases,2026-W47,iso_week,CHFL,CHFL,all,agegroup_ili_ari,female,positive,all,376,4607458,8.16,55.5,14.61,NA,NA,NA,NA,NA,TRUE
-cases,2026-W48,iso_week,CHFL,CHFL,all,agegroup_ili_ari,male,positive,all,298,4560553,6.53,46.6,13.13,NA,NA,NA,NA,NA,TRUE
+cases,2026-W47,iso_week,CHFL,CHFL,all,agegroup_ili_ari,female,positive,all,378,4607458,8.2,55.3,14.65,NA,NA,NA,NA,NA,TRUE
+cases,2026-W48,iso_week,CHFL,CHFL,all,agegroup_ili_ari,male,positive,all,323,4560553,7.08,46.7,13.79,NA,NA,NA,NA,NA,TRUE
 cases,2026-W48,iso_week,CHFL,CHFL,all,agegroup_ili_ari,unknown,positive,all,0,NA,NA,0,NA,NA,NA,NA,NA,NA,TRUE
-cases,2026-W48,iso_week,CHFL,CHFL,all,agegroup_ili_ari,female,positive,all,341,4607458,7.4,53.4,15.56,NA,NA,NA,NA,NA,TRUE
+cases,2026-W48,iso_week,CHFL,CHFL,all,agegroup_ili_ari,female,positive,all,368,4607458,7.99,53.3,16.19,NA,NA,NA,NA,NA,TRUE
+cases,2026-W49,iso_week,CHFL,CHFL,all,agegroup_ili_ari,male,positive,all,409,4560553,8.97,47.9,16.05,NA,NA,NA,NA,NA,TRUE
+cases,2026-W49,iso_week,CHFL,CHFL,all,agegroup_ili_ari,unknown,positive,all,2,NA,NA,0.2,NA,NA,NA,NA,NA,NA,TRUE
+cases,2026-W49,iso_week,CHFL,CHFL,all,agegroup_ili_ari,female,positive,all,443,4607458,9.61,51.9,17.6,NA,NA,NA,NA,NA,TRUE
 cases,2020-M02,month,CHFL,CHFL,all,agegroup_ili_ari,all,positive,all,45,8709355,0.52,100,NA,NA,NA,NA,NA,NA,TRUE
 cases,2020-M03,month,CHFL,CHFL,all,agegroup_ili_ari,all,positive,all,19069,8709355,218.95,100,NA,NA,NA,NA,NA,NA,TRUE
 cases,2020-M04,month,CHFL,CHFL,all,agegroup_ili_ari,all,positive,all,10747,8709355,123.4,100,NA,NA,NA,NA,NA,NA,TRUE
@@ -13838,15 +13877,16 @@ cases,2025-M10,month,CHFL,CHFL,all,agegroup_ili_ari,all,positive,all,2573,916801
 cases,2025-M11,month,CHFL,CHFL,all,agegroup_ili_ari,all,positive,all,2140,9168011,23.34,100,NA,rising,NA,NA,NA,NA,TRUE
 cases,2025-M12,month,CHFL,CHFL,all,agegroup_ili_ari,all,positive,all,2595,9168011,28.3,100,NA,stagnant,NA,NA,NA,NA,TRUE
 cases,2026-M01,month,CHFL,CHFL,all,agegroup_ili_ari,all,positive,all,1388,9168011,15.14,100,NA,stagnant,NA,NA,NA,NA,TRUE
-cases,2026-M02,month,CHFL,CHFL,all,agegroup_ili_ari,all,positive,all,575,9168011,6.27,100,NA,falling,NA,NA,NA,NA,TRUE
+cases,2026-M02,month,CHFL,CHFL,all,agegroup_ili_ari,all,positive,all,576,9168011,6.28,100,NA,falling,NA,NA,NA,NA,TRUE
 cases,2026-M03,month,CHFL,CHFL,all,agegroup_ili_ari,all,positive,all,235,9168011,2.56,100,NA,falling,NA,NA,NA,NA,TRUE
-cases,2026-M04,month,CHFL,CHFL,all,agegroup_ili_ari,all,positive,all,97,9168011,1.06,100,NA,falling,NA,NA,NA,NA,TRUE
+cases,2026-M04,month,CHFL,CHFL,all,agegroup_ili_ari,all,positive,all,97,9168011,1.06,100,NA,stagnant,NA,NA,NA,NA,TRUE
 cases,2026-M05,month,CHFL,CHFL,all,agegroup_ili_ari,all,positive,all,56,9168011,0.61,100,NA,falling,NA,NA,NA,NA,TRUE
 cases,2026-M06,month,CHFL,CHFL,all,agegroup_ili_ari,all,positive,all,46,9168011,0.5,100,NA,falling,NA,NA,NA,NA,TRUE
 cases,2026-M07,month,CHFL,CHFL,all,agegroup_ili_ari,all,positive,all,57,9168011,0.62,100,NA,falling,NA,NA,NA,NA,TRUE
 cases,2026-M08,month,CHFL,CHFL,all,agegroup_ili_ari,all,positive,all,114,9168011,1.24,100,NA,rising,NA,NA,NA,NA,TRUE
 cases,2026-M09,month,CHFL,CHFL,all,agegroup_ili_ari,all,positive,all,348,9168011,3.8,100,NA,rising,NA,NA,NA,NA,TRUE
 cases,2026-M10,month,CHFL,CHFL,all,agegroup_ili_ari,all,positive,all,858,9168011,9.36,100,NA,rising,NA,NA,NA,NA,TRUE
+cases,2026-M11,month,CHFL,CHFL,all,agegroup_ili_ari,all,positive,all,2541,9168011,27.72,100,NA,rising,NA,NA,NA,NA,TRUE
 cases,2020,year,CHFL,CHFL,all,agegroup_ili_ari,all,positive,all,456443,8709355,5240.84,100,NA,NA,NA,NA,NA,NA,TRUE
 cases,2021,year,CHFL,CHFL,all,agegroup_ili_ari,all,positive,all,900839,8778099,10262.35,100,NA,NA,444396,5021.51,95.8,NA,TRUE
 cases,2022,year,CHFL,CHFL,all,agegroup_ili_ari,all,positive,all,3045024,8855062,34387.38,100,NA,rising,2144185,24125.03,235.1,NA,TRUE

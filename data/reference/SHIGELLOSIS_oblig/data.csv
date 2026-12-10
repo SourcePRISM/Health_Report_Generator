@@ -165,6 +165,7 @@ cases,2026-M07,month,CHFL,CHFL,all,agegroup_food,all,23,9168011,0.25,134,NA,stag
 cases,2026-M08,month,CHFL,CHFL,all,agegroup_food,all,31,9168011,0.34,165,NA,stagnant,NA,NA,NA,NA,NA,TRUE
 cases,2026-M09,month,CHFL,CHFL,all,agegroup_food,all,15,9168011,0.16,180,NA,stagnant,NA,NA,NA,NA,NA,TRUE
 cases,2026-M10,month,CHFL,CHFL,all,agegroup_food,all,26,9168011,0.28,206,NA,stagnant,NA,NA,NA,NA,NA,TRUE
+cases,2026-M11,month,CHFL,CHFL,all,agegroup_food,all,29,9168011,0.32,235,NA,stagnant,NA,NA,NA,NA,NA,TRUE
 min_value_10y,2022-M01,month,CHFL,CHFL,all,agegroup_food,all,4,NA,0.05,4,NA,NA,NA,NA,NA,NA,NA,TRUE
 min_value_10y,2022-M02,month,CHFL,CHFL,all,agegroup_food,all,2,NA,0.02,6,NA,NA,NA,NA,NA,NA,NA,TRUE
 min_value_10y,2022-M03,month,CHFL,CHFL,all,agegroup_food,all,1,NA,0.01,7,NA,NA,NA,NA,NA,NA,NA,TRUE
@@ -223,6 +224,7 @@ min_value_10y,2026-M07,month,CHFL,CHFL,all,agegroup_food,all,4,NA,0.05,31,NA,NA,
 min_value_10y,2026-M08,month,CHFL,CHFL,all,agegroup_food,all,0,NA,0,47,NA,NA,NA,NA,NA,NA,NA,TRUE
 min_value_10y,2026-M09,month,CHFL,CHFL,all,agegroup_food,all,1,NA,0.01,49,NA,NA,NA,NA,NA,NA,NA,TRUE
 min_value_10y,2026-M10,month,CHFL,CHFL,all,agegroup_food,all,2,NA,0.02,51,NA,NA,NA,NA,NA,NA,NA,TRUE
+min_value_10y,2026-M11,month,CHFL,CHFL,all,agegroup_food,all,2,NA,0.02,53,NA,NA,NA,NA,NA,NA,NA,TRUE
 median_value_10y,2022-M01,month,CHFL,CHFL,all,agegroup_food,all,13,NA,0.15,13,NA,NA,NA,NA,NA,NA,NA,TRUE
 median_value_10y,2022-M02,month,CHFL,CHFL,all,agegroup_food,all,12,NA,0.14,24,NA,NA,NA,NA,NA,NA,NA,TRUE
 median_value_10y,2022-M03,month,CHFL,CHFL,all,agegroup_food,all,11,NA,0.13,34,NA,NA,NA,NA,NA,NA,NA,TRUE
@@ -281,6 +283,7 @@ median_value_10y,2026-M07,month,CHFL,CHFL,all,agegroup_food,all,12,NA,0.14,94,NA
 median_value_10y,2026-M08,month,CHFL,CHFL,all,agegroup_food,all,20,NA,0.22,113,NA,NA,NA,NA,NA,NA,NA,TRUE
 median_value_10y,2026-M09,month,CHFL,CHFL,all,agegroup_food,all,16,NA,0.18,131,NA,NA,NA,NA,NA,NA,NA,TRUE
 median_value_10y,2026-M10,month,CHFL,CHFL,all,agegroup_food,all,24,NA,0.27,155,NA,NA,NA,NA,NA,NA,NA,TRUE
+median_value_10y,2026-M11,month,CHFL,CHFL,all,agegroup_food,all,26,NA,0.28,181,NA,NA,NA,NA,NA,NA,NA,TRUE
 max_value_10y,2022-M01,month,CHFL,CHFL,all,agegroup_food,all,32,NA,0.38,32,NA,NA,NA,NA,NA,NA,NA,TRUE
 max_value_10y,2022-M02,month,CHFL,CHFL,all,agegroup_food,all,17,NA,0.2,49,NA,NA,NA,NA,NA,NA,NA,TRUE
 max_value_10y,2022-M03,month,CHFL,CHFL,all,agegroup_food,all,21,NA,0.24,60,NA,NA,NA,NA,NA,NA,NA,TRUE
@@ -339,6 +342,7 @@ max_value_10y,2026-M07,month,CHFL,CHFL,all,agegroup_food,all,23,NA,0.26,134,NA,N
 max_value_10y,2026-M08,month,CHFL,CHFL,all,agegroup_food,all,39,NA,0.45,165,NA,NA,NA,NA,NA,NA,NA,TRUE
 max_value_10y,2026-M09,month,CHFL,CHFL,all,agegroup_food,all,25,NA,0.27,180,NA,NA,NA,NA,NA,NA,NA,TRUE
 max_value_10y,2026-M10,month,CHFL,CHFL,all,agegroup_food,all,37,NA,0.43,210,NA,NA,NA,NA,NA,NA,NA,TRUE
+max_value_10y,2026-M11,month,CHFL,CHFL,all,agegroup_food,all,29,NA,0.32,235,NA,NA,NA,NA,NA,NA,NA,TRUE
 cases,2013,year,AG,canton,all,agegroup_food,all,11,636362,1.73,NA,NA,NA,7.5,NA,NA,NA,NA,TRUE
 cases,2013,year,AI,canton,all,agegroup_food,all,0,15778,0,NA,NA,NA,0,NA,NA,NA,NA,TRUE
 cases,2013,year,AR,canton,all,agegroup_food,all,0,53691,0,NA,NA,NA,0,NA,NA,NA,NA,TRUE

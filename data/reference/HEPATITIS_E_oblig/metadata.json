@@ -2,8 +2,8 @@
   "metaVariables": {
     "topic": "hepatitis_e",
     "source": "mandatory_reporting_system",
-    "publishingDate": "2026-11-11",
-    "sourceDate": "2026-11-10",
+    "publishingDate": "2026-12-09",
+    "sourceDate": "2026-12-08",
     "publicationFrequency": {
       "frequency": "monthly",
       "frequencyDescription": "First Wednesday after day 7 of every month. The exact weekday can vary due to public holidays."
